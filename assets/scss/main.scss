@@ -2343,27 +2343,17 @@ body::before {
     background 0.25s ease;
 }
 
-.cursor-ring.is-link span {
-  transform: scale(1.6);
-  background: rgba(0, 122, 120, 0.14);
+body {
+  cursor: url('../img/cursor-freccia-piccola-verde.svg') 1 1, auto;
 }
 
-.cursor-ring.is-card span {
-  transform: scale(1.3);
-  background: rgba(0, 122, 120, 0.1);
-}
-
-.cursor-ring.is-card.is-still span {
-  transform: scale(1.25);
-  background: #007A78;
-}
-
-.cursor-ring.is-down span {
-  transform: scale(0.85);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .cursor-ring span {
-    transition: none;
-  }
+a,
+button,
+[role="button"],
+.btn,
+.ed-tile,
+input[type="submit"],
+label[for],
+summary {
+  cursor: url('../img/cursor-mano-piccola-verde.svg') 9 1, pointer;
 }

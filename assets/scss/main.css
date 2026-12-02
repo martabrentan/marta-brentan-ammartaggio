@@ -1885,4 +1885,46 @@ select,
 .about-photo::before,
 .form-thanks .thanks-planet {
   border-radius: 50% !important;
+}
+
+/* ==========================================================
+   AREA CARD: SENZA PILLS
+========================================================== */
+body .area-card .area-tags {
+  display: none;
+}
+
+body .area-card h3 {
+  margin-bottom: 0;
+}
+
+/* ==========================================================
+   CARD DELLE AREE: PILLS PIENE (non trasparenti)
+   Le parole restano, per far capire meglio il titolo.
+   L'etichetta in alto a destra ripeteva il titolo: nascosta.
+========================================================== */
+.portfolio-card-category {
+  display: none;
+}
+
+/* Etichette da archivio: carta, bordo a penna, ombra piena, battute a macchina */
+.portfolio-card-tags span {
+  padding: 0.35rem 0.6rem 0.3rem;
+  border: 1.5px solid #333333;
+  border-radius: 0 !important;
+  background: #FAF9F6;
+  color: #333333;
+  font-family: "Courier Prime", "Courier New", monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 2px 2px 0 #333333;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  transform: rotate(-1.5deg);
+}
+
+.portfolio-card-tags span:nth-child(even) {
+  transform: rotate(1.2deg);
 }/*# sourceMappingURL=main.css.map */

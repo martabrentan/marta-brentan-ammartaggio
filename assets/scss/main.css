@@ -30,7 +30,7 @@ a:hover, a:focus, a:active {
 .btn {
   background-color: #007A78;
   color: #FAF9F6;
-  border-radius: 10px;
+  border-radius: 12px;
   border: none;
   padding: 0.7rem 1.4rem;
   transition: 0.3s ease;
@@ -180,9 +180,8 @@ p {
   justify-content: center;
   background: #ffffff;
   border: none;
-  border-radius: 50%;
+  border-radius: 12px;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
-  cursor: pointer;
   font-size: 1.2rem;
   color: #333333;
   opacity: 0;
@@ -233,7 +232,7 @@ p {
   padding: 0;
   background: none;
   box-shadow: none;
-  border-radius: 0;
+  border-radius: 12px;
   text-align: left;
   display: flex;
   flex-direction: column;
@@ -246,7 +245,7 @@ p {
   aspect-ratio: 4/3;
   height: auto;
   object-fit: cover;
-  border-radius: 14px;
+  border-radius: 12px;
   margin-bottom: 0.9rem;
   transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
@@ -285,7 +284,7 @@ p {
   aspect-ratio: 4/3;
   margin-bottom: 0.9rem;
   overflow: hidden;
-  border-radius: 14px;
+  border-radius: 12px;
   background: #eae8e2;
 }
 
@@ -296,7 +295,7 @@ p {
   height: 100%;
   margin: 0;
   object-fit: cover;
-  border-radius: 0;
+  border-radius: 12px;
   opacity: 0;
   transition: opacity 0.35s ease;
 }
@@ -342,7 +341,7 @@ p {
   width: 100%;
   aspect-ratio: 16/9;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: 12px;
   background: #e8e8e8;
 }
 
@@ -409,7 +408,7 @@ p {
   height: 100%;
   overflow: hidden;
   isolation: isolate;
-  border-radius: 28px;
+  border-radius: 12px;
   color: #FFFFFF;
   text-decoration: none;
   background: #333333;
@@ -448,7 +447,7 @@ p {
   max-width: calc(100% - 2.2rem);
   padding: 0.45rem 0.85rem;
   border: 1px solid rgba(255, 255, 255, 0.22);
-  border-radius: 999px;
+  border-radius: 12px;
   background: rgba(255, 255, 255, 0.16);
   color: #FFFFFF;
   font-family: "Epilogue", sans-serif;
@@ -514,7 +513,7 @@ p {
   box-sizing: border-box;
   padding: 0.4rem 0.65rem;
   border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 999px;
+  border-radius: 12px;
   background: rgba(255, 255, 255, 0.14);
   color: #FFFFFF;
   font-family: "Epilogue", sans-serif;
@@ -537,7 +536,7 @@ p {
   box-sizing: border-box;
   margin-top: 0;
   padding: 0.75rem;
-  border-radius: 999px;
+  border-radius: 12px;
   background: #FFFFFF;
   color: #333333;
   font-family: "Epilogue", sans-serif;
@@ -616,7 +615,7 @@ p {
   .portfolio-glass-card {
     min-height: 0;
     height: auto;
-    border-radius: 25px;
+    border-radius: 12px;
   }
   .portfolio-card-content {
     padding: 1.35rem;
@@ -723,7 +722,7 @@ p {
   z-index: 9999;
   width: 280px;
   height: 200px;
-  border-radius: 4px;
+  border-radius: 12px;
   overflow: hidden;
   opacity: 0;
   transform: translate(-50%, -60%);
@@ -772,7 +771,7 @@ p {
   .hl-mob-img {
     width: 80px;
     height: 64px;
-    border-radius: 6px;
+    border-radius: 12px;
     overflow: hidden;
     flex-shrink: 0;
     margin-left: 1rem;
@@ -856,7 +855,7 @@ p {
   max-width: 92vw;
   max-height: 90vh;
   object-fit: contain;
-  border-radius: 4px;
+  border-radius: 12px;
   cursor: zoom-in;
   opacity: 0;
   transform: scale(0.94);
@@ -873,7 +872,6 @@ p {
   right: 2rem;
   color: white;
   font-size: 2rem;
-  cursor: pointer;
   opacity: 0.6;
   background: none;
   border: none;
@@ -930,7 +928,7 @@ p {
   object-fit: contain;
   padding: 4px;
   background: white;
-  border-radius: 10px;
+  border-radius: 12px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
   opacity: 0.9;
   transition: 0.3s ease;
@@ -958,7 +956,7 @@ p {
   margin: 0 auto;
   padding: 2rem;
   background: #ffffff;
-  border-radius: 20px;
+  border-radius: 12px;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
 }
 .contact-form .form-group {
@@ -1052,7 +1050,7 @@ p {
   justify-content: center;
   align-items: center;
   background: #007A78;
-  border-radius: 50%;
+  border-radius: 12px;
   padding: 0;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
   z-index: 9999;
@@ -1262,7 +1260,7 @@ p {
   overflow: hidden;
   background: #fff;
   border: 1px solid rgba(51, 51, 51, 0.12);
-  border-radius: 10px;
+  border-radius: 12px;
 }
 
 .content-case-image {
@@ -1322,7 +1320,7 @@ p {
 .content-tags li {
   padding: 0.4rem 0.65rem;
   border: 1px solid rgba(0, 122, 120, 0.3);
-  border-radius: 100px;
+  border-radius: 12px;
   color: #285b59;
   font-size: 0.75rem;
   line-height: 1.4;
@@ -1592,7 +1590,7 @@ p {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 14px;
+  border-radius: 12px;
 }
 
 .case-fig {
@@ -1840,56 +1838,6 @@ body::before {
     margin: 24px auto 0;
   }
 }
-.has-custom-cursor,
-.has-custom-cursor * {
-  cursor: none !important;
-}
-
-.cursor-dot,
-.cursor-ring {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 9999;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.2s ease;
-}
-
-.cursor-dot.is-visible,
-.cursor-ring.is-visible {
-  opacity: 1;
-}
-
-.cursor-dot {
-  width: 9px;
-  height: 9px;
-  margin: -4.5px 0 0 -4.5px;
-  border-radius: 50%;
-  background: #007A78;
-  transition: opacity 0.2s ease, scale 0.2s ease;
-}
-
-.cursor-dot.is-hidden {
-  scale: 0;
-}
-
-.cursor-ring {
-  width: 32px;
-  height: 32px;
-  margin: -16px 0 0 -16px;
-}
-
-.cursor-ring span {
-  display: block;
-  width: 100%;
-  height: 100%;
-  border: 1.5px solid #007A78;
-  border-radius: 50%;
-  background: rgba(0, 122, 120, 0);
-  transition: transform 0.25s ease, background 0.25s ease;
-}
-
 body {
   cursor: url("../img/cursor-freccia-piccola-verde.svg") 1 1, auto;
 }
@@ -1903,4 +1851,38 @@ input[type=submit],
 label[for],
 summary {
   cursor: url("../img/cursor-mano-piccola-verde.svg") 9 1, pointer;
+}
+
+/* ==========================================================
+   UN SOLO RAGGIO, COME LA VIRGOLETTA SCURA DEL LOGO
+   Stesso raggio su card, bottoni, pills, tag e campi.
+   Vale anche per gli stili scritti dentro le singole pagine.
+========================================================== */
+.btn,
+button,
+input,
+textarea,
+select,
+.carousel-arrow,
+.scrollup-mobile,
+[class*=card],
+[class*=tile],
+[class*=pill],
+[class*=badge],
+[class*=chip],
+[class*=tag] span,
+.content-tags li,
+.lm-w,
+.lm-kit,
+.lm-phone img,
+.case-img,
+.project-media,
+.project-media img,
+.works-item-media {
+  border-radius: 12px !important;
+}
+
+.about-photo::before,
+.form-thanks .thanks-planet {
+  border-radius: 50% !important;
 }/*# sourceMappingURL=main.css.map */

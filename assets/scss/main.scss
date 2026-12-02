@@ -7,6 +7,8 @@ $color-text: #333333;
 $color-primary: #007A78;
 $color-primary-light: #009B98;
 
+$radius-soft: 12px;
+
 $color-white: #ffffff;
 $color-grey: #999999;
 $color-light-grey: #e8e8e8;
@@ -49,7 +51,7 @@ a {
 .btn {
   background-color: $color-primary;
   color: $color-panna;
-  border-radius: 10px;
+  border-radius: $radius-soft;
   border: none;
   padding: .7rem 1.4rem;
   transition: .3s ease;
@@ -229,11 +231,10 @@ p {
 
   background: $color-white;
   border: none;
-  border-radius: 50%;
+  border-radius: $radius-soft;
 
   box-shadow: 0 4px 14px rgba(0,0,0,.15);
 
-  cursor: pointer;
   font-size: 1.2rem;
   color: $color-text;
 
@@ -293,7 +294,7 @@ p {
   padding: 0;
   background: none;
   box-shadow: none;
-  border-radius: 0;
+  border-radius: $radius-soft;
   text-align: left;
   display: flex;
   flex-direction: column;
@@ -306,7 +307,7 @@ p {
     aspect-ratio: 4 / 3;
     height: auto;
     object-fit: cover;
-    border-radius: 14px;
+    border-radius: $radius-soft;
     margin-bottom: .9rem;
     transition: transform .35s ease, box-shadow .35s ease;
   }
@@ -333,7 +334,7 @@ p {
   aspect-ratio: 4 / 3;
   margin-bottom: .9rem;
   overflow: hidden;
-  border-radius: 14px;
+  border-radius: $radius-soft;
   background: #eae8e2;
 }
 .project-card .project-media img {
@@ -343,7 +344,7 @@ p {
   height: 100%;
   margin: 0;
   object-fit: cover;
-  border-radius: 0;
+  border-radius: $radius-soft;
   opacity: 0;
   transition: opacity .35s ease;
 }
@@ -382,7 +383,7 @@ p {
   width: 100%;
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  border-radius: 16px;
+  border-radius: $radius-soft;
   background: $color-light-grey;
 }
 
@@ -454,7 +455,7 @@ p {
   height: 100%;
   overflow: hidden;
   isolation: isolate;
-  border-radius: 28px;
+  border-radius: $radius-soft;
   color: #FFFFFF;
   text-decoration: none;
   background: #333333;
@@ -502,7 +503,7 @@ p {
   max-width: calc(100% - 2.2rem);
   padding: 0.45rem 0.85rem;
   border: 1px solid rgba(255, 255, 255, 0.22);
-  border-radius: 999px;
+  border-radius: $radius-soft;
   background: rgba(255, 255, 255, 0.16);
   color: #FFFFFF;
   font-family: "Epilogue", sans-serif;
@@ -568,7 +569,7 @@ p {
   box-sizing: border-box;
   padding: 0.4rem 0.65rem;
   border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 999px;
+  border-radius: $radius-soft;
   background: rgba(255, 255, 255, 0.14);
   color: #FFFFFF;
   font-family: "Epilogue", sans-serif;
@@ -591,7 +592,7 @@ p {
   box-sizing: border-box;
   margin-top: 0;
   padding: 0.75rem;
-  border-radius: 999px;
+  border-radius: $radius-soft;
   background: #FFFFFF;
   color: #333333;
   font-family: "Epilogue", sans-serif;
@@ -685,7 +686,7 @@ p {
   .portfolio-glass-card {
     min-height: 0;
     height: auto;
-    border-radius: 25px;
+    border-radius: $radius-soft;
   }
 
   .portfolio-card-content {
@@ -841,7 +842,7 @@ p {
   width:280px;
   height:200px;
 
-  border-radius:4px;
+  border-radius: $radius-soft;
 
   overflow:hidden;
 
@@ -924,7 +925,7 @@ p {
     width:80px;
     height:64px;
 
-    border-radius:6px;
+    border-radius: $radius-soft;
 
     overflow:hidden;
 
@@ -1075,7 +1076,7 @@ p {
 
   object-fit:contain;
 
-  border-radius:4px;
+  border-radius: $radius-soft;
 
   cursor:zoom-in;
 
@@ -1105,8 +1106,6 @@ p {
   color:white;
 
   font-size:2rem;
-
-  cursor:pointer;
 
   opacity:.6;
 
@@ -1208,7 +1207,7 @@ p {
 
     background:white;
 
-    border-radius:10px;
+    border-radius: $radius-soft;
 
     box-shadow:0 2px 4px rgba(0,0,0,.05);
 
@@ -1255,7 +1254,7 @@ p {
 
   background:$color-white;
 
-  border-radius:20px;
+  border-radius: $radius-soft;
 
   box-shadow:0 6px 18px rgba(0,0,0,.08);
 
@@ -1289,7 +1288,7 @@ p {
 
     border:1px solid rgba(0,0,0,.15);
 
-    border-radius:12px;
+    border-radius: $radius-soft;
 
     background:white;
 
@@ -1315,7 +1314,7 @@ p {
 
     padding:.9rem 2rem;
 
-    border-radius:12px;
+    border-radius: $radius-soft;
 
     font-size:1rem;
 
@@ -1430,7 +1429,7 @@ p {
 
   background:$color-primary;
 
-  border-radius:50%;
+  border-radius: $radius-soft;
 
   padding:0;
 
@@ -1607,7 +1606,7 @@ p {
     padding: 1.2rem 1.5rem;
     border-left: 4px solid $color-primary;
     background: rgba(0,0,0,.03);
-    border-radius: 12px;
+    border-radius: $radius-soft;
   }
 }
 
@@ -1761,7 +1760,7 @@ p {
   overflow: hidden;
   background: #fff;
   border: 1px solid rgba(51, 51, 51, 0.12);
-  border-radius: 10px;
+  border-radius: $radius-soft;
 }
 
 .content-case-image {
@@ -1821,7 +1820,7 @@ p {
 .content-tags li {
   padding: 0.4rem 0.65rem;
   border: 1px solid rgba(0, 122, 120, 0.3);
-  border-radius: 100px;
+  border-radius: $radius-soft;
   color: #285b59;
   font-size: 0.75rem;
   line-height: 1.4;
@@ -2083,7 +2082,7 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 14px;
+  border-radius: $radius-soft;
 }
 .case-fig {
   margin: 1.5rem 0 0;
@@ -2282,67 +2281,13 @@ body::before {
   max-width:none;
   aspect-ratio:auto;
   object-fit:contain;
-  border-radius:0;
+  border-radius: 0;
   box-shadow:none;
   filter:drop-shadow(0 14px 24px rgba(0,0,0,.18));  /* segue il contorno della figura */
 }
 @media (max-width:991px){
   .about-photo{width:min(80%,320px);margin:24px auto 0}
 }
-.has-custom-cursor,
-.has-custom-cursor * {
-  cursor: none !important;
-}
-
-.cursor-dot,
-.cursor-ring {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 9999;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 0.2s ease;
-}
-
-.cursor-dot.is-visible,
-.cursor-ring.is-visible {
-  opacity: 1;
-}
-
-.cursor-dot {
-  width: 9px;
-  height: 9px;
-  margin: -4.5px 0 0 -4.5px;
-  border-radius: 50%;
-  background: #007A78;
-  transition:
-    opacity 0.2s ease,
-    scale 0.2s ease;
-}
-
-.cursor-dot.is-hidden {
-  scale: 0;
-}
-
-.cursor-ring {
-  width: 32px;
-  height: 32px;
-  margin: -16px 0 0 -16px;
-}
-
-.cursor-ring span {
-  display: block;
-  width: 100%;
-  height: 100%;
-  border: 1.5px solid #007A78;
-  border-radius: 50%;
-  background: rgba(0, 122, 120, 0);
-  transition:
-    transform 0.25s ease,
-    background 0.25s ease;
-}
-
 body {
   cursor: url('../img/cursor-freccia-piccola-verde.svg') 1 1, auto;
 }
@@ -2356,4 +2301,39 @@ input[type="submit"],
 label[for],
 summary {
   cursor: url('../img/cursor-mano-piccola-verde.svg') 9 1, pointer;
+}
+
+/* ==========================================================
+   UN SOLO RAGGIO, COME LA VIRGOLETTA SCURA DEL LOGO
+   Stesso raggio su card, bottoni, pills, tag e campi.
+   Vale anche per gli stili scritti dentro le singole pagine.
+========================================================== */
+
+.btn,
+button,
+input,
+textarea,
+select,
+.carousel-arrow,
+.scrollup-mobile,
+[class*="card"],
+[class*="tile"],
+[class*="pill"],
+[class*="badge"],
+[class*="chip"],
+[class*="tag"] span,
+.content-tags li,
+.lm-w,
+.lm-kit,
+.lm-phone img,
+.case-img,
+.project-media,
+.project-media img,
+.works-item-media {
+  border-radius: $radius-soft !important;
+}
+
+.about-photo::before,
+.form-thanks .thanks-planet {
+  border-radius: 50% !important;
 }

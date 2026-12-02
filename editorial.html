@@ -9,7 +9,6 @@
   <meta name="description" content="Progetti editoriali di Marta Brentan: editing, contenuti, strutture narrative e pagine pensate per la lettura.">
   <meta name="keywords" content="editorial, editoria, editing, contenuti, pagine editoriali, Marta Brentan">
   <meta name="author" content="Marta Brentan">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta property="og:title" content="Editorial – Marta Brentan">
   <meta property="og:description" content="Editing, contenuti e layout editoriali progettati per essere chiari, leggibili e curati...">
   <meta property="og:type" content="website">
@@ -120,7 +119,7 @@ Dal libro al web, dalle copertine alle interfacce        </h2>
   </section>
 
   <!-- PROGETTI PRINCIPALI -->
-  <section class="ed-section" aria-labelledby="ed-selected">
+  <section class="ed-section" aria-label="Progetti principali">
     <div class="container">
 
       <div class="ed-grid" data-reveal-group>
@@ -154,12 +153,12 @@ Dal libro al web, dalle copertine alle interfacce        </h2>
       </div>
     </div>
   </section>
-<style>, in fondo (togli le vecchie regole .ed-tile/.ed-mosaic se le avevi già incollate) ============ -->
 <style>
     /* ===== Alcuni lavori: griglia a righe giustificate ===== */
     .ed-index { padding: 2.5rem 0 4rem; }
     .ed-index-top { display:flex; justify-content:space-between; align-items:flex-end; gap:1.5rem; border-bottom:2px solid #333333; padding-bottom:1rem; margin-bottom:1rem; }
-    .ed-index-top h3 { margin:0; font-family:"Fraunces",serif; font-weight:700; letter-spacing:-.03em; }
+    .ed-index-top h3,
+    .ed-index-top h4 { margin:0; font-family:"Fraunces",serif; font-weight:700; letter-spacing:-.03em; }
     .ed-count { margin:0; max-width:none; font-size:.78rem; letter-spacing:.14em; text-transform:uppercase; color:#777; white-space:nowrap; }
     .ed-mosaic { display:flex; flex-direction:column; gap:var(--g); --g:clamp(.55rem,.9vw,.9rem); }
     .ed-row { display:flex; gap:var(--g); }
@@ -446,6 +445,7 @@ Dal libro al web, dalle copertine alle interfacce        </h2>
 <!-- 1. Bootstrap -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="assets/js/motion.js" defer></script>
+<script src="assets/js/cursor.js" defer></script>
 
 <!-- 2. Scroll up mobile -->
 <script>

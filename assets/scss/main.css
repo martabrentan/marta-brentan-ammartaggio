@@ -1839,4 +1839,78 @@ body::before {
     width: min(80%, 320px);
     margin: 24px auto 0;
   }
+}
+.has-custom-cursor,
+.has-custom-cursor * {
+  cursor: none !important;
+}
+
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.cursor-dot.is-visible,
+.cursor-ring.is-visible {
+  opacity: 1;
+}
+
+.cursor-dot {
+  width: 9px;
+  height: 9px;
+  margin: -4.5px 0 0 -4.5px;
+  border-radius: 50%;
+  background: #007A78;
+  transition: opacity 0.2s ease, scale 0.2s ease;
+}
+
+.cursor-dot.is-hidden {
+  scale: 0;
+}
+
+.cursor-ring {
+  width: 32px;
+  height: 32px;
+  margin: -16px 0 0 -16px;
+}
+
+.cursor-ring span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 1.5px solid #007A78;
+  border-radius: 50%;
+  background: rgba(0, 122, 120, 0);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.cursor-ring.is-link span {
+  transform: scale(1.6);
+  background: rgba(0, 122, 120, 0.14);
+}
+
+.cursor-ring.is-card span {
+  transform: scale(1.3);
+  background: rgba(0, 122, 120, 0.1);
+}
+
+.cursor-ring.is-card.is-still span {
+  transform: scale(1.25);
+  background: #007A78;
+}
+
+.cursor-ring.is-down span {
+  transform: scale(0.85);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-ring span {
+    transition: none;
+  }
 }/*# sourceMappingURL=main.css.map */

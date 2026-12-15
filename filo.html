@@ -145,8 +145,8 @@
             Cervello a linea unica in fucsia, con il gambo che si trasforma nel filo.
           </p>
           <p>
-            Un cervello disegnato a una sola linea fucsia, che sul bordo diventa un filo. Il filo attraversa il sito, pagina dopo pagina, e tiene insieme tre percorsi: aziende, scuole, individuali.</p>
-           <p> Il cervello rappresenta il pensiero, il centro del lavoro di Laura: fermarsi sulle domande ed esaminare le proprie idee.</p> 
+            Un cervello disegnato a una sola linea fucsia, che sul bordo diventa un filo. Il filo attraversa il sito, pagina dopo pagina, e tiene insieme tre percorsi: aziende, scuole, individuali.
+            Il cervello rappresenta il pensiero, il centro del lavoro di Laura: fermarsi sulle domande ed esaminare le proprie idee.
           </p>
           <p>
             Il filo esce dal cervello e attraversa le pagine: è il collegamento tra pensiero, dialogo e persone.
@@ -341,7 +341,13 @@
           <p>
             Il percorso si apre con la Home e prosegue con Chi sono, le tre consulenze per aziende, scuole e privati, gli Articoli e i Contatti. Chi scrive sceglie il proprio modulo: ogni pubblico ha il suo.
           </p>
-             <a
+          <p>
+            Un filo fucsia attraversa le pagine, e il cervello in linea, che è anche il logo, apre il sito con una breve animazione. Il cursore si trasforma in un piccolo segno che cambia colore a seconda dello sfondo, così resta leggibile ovunque.
+          </p>
+          <p>
+            Sul desktop il cursore diventa un punto del filo. Ogni titolo ha una parola in corsivo fucsia. Si dà del tu. Il filo attraversa l'intestazione e compare la pagina.
+          </p>
+          <a
             href="https://www.figma.com/design/Yxr6KSfdEsyNtBPj1SDirK/Sito-Web-Laura-Fanfani?node-id=23-2&t=mg9Kc89s5RzWMq0k-1"
             class="btn mt-3"
             target="_blank"
@@ -349,13 +355,6 @@
           >
             Guarda i prototipi su Figma
           </a>
-          <p>
-            Un filo fucsia attraversa le pagine, e il cervello in linea, che è anche il logo, apre il sito con una breve animazione. Il cursore si trasforma in un piccolo segno che cambia colore a seconda dello sfondo, così resta leggibile ovunque.
-          </p>
-          <p>
-            Sul desktop il cursore diventa un punto del filo. Ogni titolo ha una parola in corsivo fucsia. Si dà del tu. Il filo attraversa l'intestazione e compare la pagina.
-          </p>
-       
         </div>
         <div class="case-duo">
           <figure class="case-fig">
@@ -382,7 +381,6 @@
             alt="Le pagine del sito di Laura Fanfani in versione desktop e mobile: Home, Chi sono, consulenze aziende, scuole e individuale, contatti, articoli e modello articolo"
             loading="lazy"
           >
-          
         </figure>
       </section>
       <section class="case-more" data-thread-section>
@@ -561,11 +559,16 @@
 (function () {
   var v = document.getElementById('filoCervello');
   if (!v) return;
+  var SPEED = 1.75; /* 1 = originale (7 s), 2 = doppia velocità */
+  v.defaultPlaybackRate = SPEED;
+  v.playbackRate = SPEED;
   var safari = /^((?!chrome|android|crios|fxios).)*safari/i.test(navigator.userAgent);
   if (safari) {
     v.innerHTML = '';
     v.src = 'assets/img/filo-cervello.mp4';
     v.load();
+    v.defaultPlaybackRate = SPEED;
+    v.playbackRate = SPEED;
   }
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     v.addEventListener('loadedmetadata', function () { v.currentTime = v.duration; });

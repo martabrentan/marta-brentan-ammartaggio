@@ -118,28 +118,26 @@
     .progettazione-intro .intro-copy p {
       max-width: none;
     }
+@media (min-width: 768px) {
+  .progettazione-intro .intro-copy,
+  .progettazione-intro .intro-copy p {
+    text-align: justify;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+}
 
-    @media (min-width: 768px) {
-      .progettazione-intro .intro-copy,
-      .progettazione-intro .intro-copy p {
-        text-align: justify;
-        -webkit-hyphens: auto;
-        hyphens: auto;
-      }
-    }
+@media (min-width: 992px) {
+  .progettazione-intro .intro-copy {
+    column-count: 2;
+    column-gap: 3.5rem;
+  }
 
-    @media (min-width: 992px) {
-      .progettazione-intro .intro-copy {
-        column-count: 2;
-        column-gap: 3.5rem;
-      }
-
-      .progettazione-intro .intro-copy p {
-        orphans: 3;
-        widows: 3;
-      }
-    }
-
+  .progettazione-intro .intro-copy p {
+    orphans: 3;
+    widows: 3;
+  }
+}
 
     /* SEZIONE PROGETTI */
 
@@ -175,14 +173,11 @@
       align-items: stretch;
     }
 
-    @media (min-width: 768px) {
-      .progettazione-grid {
-        grid-template-columns: repeat(6, minmax(0, 1fr));
-      }
-      .progettazione-grid > .progettazione-card { grid-column: span 2; }
-      .progettazione-grid > .progettazione-card:nth-child(n+4) { grid-column: span 3; }
-    }
-
+ @media (min-width: 768px) {
+  .progettazione-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
     .progettazione-card {
       display: flex;
       flex-direction: column;
@@ -544,9 +539,43 @@
 
       <div class="progettazione-grid" data-reveal-group>
 
-            
 
-        <!-- PROGETTO 01: LIMES -->
+ <!-- PROGETTO 01: FILO -->
+        <a href="filo.html" class="progettazione-card">
+
+          <div class="progettazione-card-image">
+            <img
+              src="assets/img/sfondo-filo.webp"
+              alt="Mockup del sito Filo"
+              loading="lazy">
+          </div>
+
+          <div class="progettazione-card-body">
+
+            <span class="progettazione-card-number">
+             
+              01 / WEB DESIGN
+            </span>
+
+            <h3>Brand Identity e Sito web per Filo</h3>
+
+            <p class="progettazione-card-description">
+  Filo è il sistema visivo che ho creato per il sito di Laura Fanfani,
+  consulente filosofica e mia amica. Logo, colore, tipografia e componenti Figma sono pensati affinché aziende, scuole e
+  persone seguino il filo giusto e arrivino a lei. 
+</p>
+
+            <p class="progettazione-card-meta">Figma e Adobe</p>
+
+            <span class="progettazione-card-cta">
+              Scopri il progetto
+              <i class="bi bi-arrow-right" aria-hidden="true"></i>
+            </span>
+
+          </div>
+        </a>
+
+        <!-- PROGETTO 02: LIMES -->
         <a href="limes.html" class="progettazione-card">
 
           <div class="progettazione-card-image">
@@ -559,7 +588,7 @@
           <div class="progettazione-card-body">
 
             <span class="progettazione-card-number">
-              01 / UX/UI REDESIGN
+              02 / UX/UI REDESIGN
             </span>
 
             <h3>Redesign Limes</h3>
@@ -584,7 +613,7 @@
         </a>
 
 
-        <!-- PROGETTO 02: AESTHETICS 4.0 -->
+        <!-- PROGETTO 03: AESTHETICS 4.0 -->
         <a href="aesthetics.html" class="progettazione-card">
 
           <div class="progettazione-card-image">
@@ -597,7 +626,7 @@
           <div class="progettazione-card-body">
 
             <span class="progettazione-card-number">
-              02 / WEB DESIGN
+              03 / WEB DESIGN
             </span>
 
             <h3>Due siti web per il settore beauty</h3>
@@ -621,7 +650,7 @@
         </a>
 
 
-        <!-- PROGETTO 03: ECODREAM -->
+        <!-- PROGETTO 04: ECODREAM -->
         <a href="ecodream.html" class="progettazione-card">
 
           <div class="progettazione-card-image">
@@ -634,7 +663,7 @@
           <div class="progettazione-card-body">
 
             <span class="progettazione-card-number">
-              03 / UX/UI Redesign
+              04 / UX/UI Redesign
             </span>
 
             <h3>Redesign Ecodream</h3>
@@ -658,7 +687,7 @@
         </a>
 
 
-        <!-- PROGETTO 04: AMMARTAGGIO -->
+        <!-- PROGETTO 05: AMMARTAGGIO -->
         <a href="ammartaggio.html" class="progettazione-card">
 
           <div class="progettazione-card-image">
@@ -671,7 +700,7 @@
           <div class="progettazione-card-body">
 
             <span class="progettazione-card-number">
-              04 / SITO PERSONALE
+              05 / SITO PERSONALE
             </span>
 
             <h3>ammartaggio.com</h3>
@@ -696,7 +725,7 @@
         </a>
 
 
-        <!-- PROGETTO 05: ARGONAUTA EDIZIONI -->
+        <!-- PROGETTO 06: ARGONAUTA EDIZIONI -->
         <a href="argonauta.html" class="progettazione-card" target="_blank" rel="noopener noreferrer">
 
           <div class="progettazione-card-image">
@@ -709,7 +738,7 @@
           <div class="progettazione-card-body">
 
             <span class="progettazione-card-number">
-              05 / WEB DESIGN
+              06 / WEB DESIGN
             </span>
 
             <h3>Argonauta Edizioni</h3>

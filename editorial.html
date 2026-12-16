@@ -47,9 +47,52 @@
     .ed-card-cta { display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.25rem; color: #007A78; font-size: .9rem; font-weight: 600; }
     .ed-card:hover .ed-card-cta { text-decoration: underline; text-underline-offset: 4px; }
 
+    /* bottoni nella scheda Argonauta */
+    .ed-card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+      margin-top: 1.25rem;
+    }
+
+    .ed-card-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      padding: .6rem 1.1rem;
+      border: 1.5px solid #007A78;
+      border-radius: 999px;
+      background: #007A78;
+      color: #fff;
+      font-size: .9rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background .2s ease, color .2s ease;
+    }
+
+    .ed-card-btn:hover {
+      background: #005f5d;
+      color: #fff;
+    }
+
+    .ed-card-btn-outline {
+      background: transparent;
+      color: #007A78;
+    }
+
+    .ed-card-btn-outline:hover {
+      background: #007A78;
+      color: #fff;
+    }
+
+    .ed-card-btn:focus-visible {
+      outline: 3px solid #007A78;
+      outline-offset: 3px;
+    }
+
     @media (max-width: 767.98px) { .ed-grid { grid-template-columns: minmax(0, 1fr); } }
     @media (max-width: 575.98px) { .ed-card-body { padding: 1.25rem; } }
-    @media (prefers-reduced-motion: reduce) { .ed-card, .ed-card-image img { transition: none; } }
+    @media (prefers-reduced-motion: reduce) { .ed-card, .ed-card-image img, .ed-card-btn { transition: none; } }
 
     /* righe dell'indice: entrata con rimbalzo senza perdere lo scatto del padding all'hover */
     .js .hl-item[data-reveal] {
@@ -124,31 +167,73 @@ Dal libro al web, dalle copertine alle interfacce        </h2>
 
       <div class="ed-grid" data-reveal-group>
 
-        <a href="assets/docs/catalogo 2026.pdf" class="ed-card" target="_blank" rel="noopener">
+        <article class="ed-card">
           <div class="ed-card-image"><img src="assets/img/ar-catalogo-banner.webp" alt="Catalogo Argonauta Edizioni 2026" loading="lazy"></div>
           <div class="ed-card-body">
             <span class="ed-card-number">01 / EDITORIAL DESIGN</span>
             <h3>Argonauta Edizioni</h3>
-            <p class="ed-card-description">Casa editrice indipendente torinese. 
-              Mi occupo dell’intera comunicazione visiva (tranne i social): 
-              dall’impaginazione dei libri al catalogo annuale, dal packaging 
-              alle locandine per eventi, fino alla gestione del sito web. 
+            <p class="ed-card-description">Casa editrice indipendente torinese.
+              Mi occupo dell’intera comunicazione visiva (tranne i social):
+              dall’impaginazione dei libri al catalogo annuale, dal packaging
+              alle locandine per eventi, fino alla gestione del sito web.
             </p>
             <p class="ed-card-meta">Impaginazione · Catalogo · Packaging · Sito web</p>
-            <span class="ed-card-cta">Sfoglia il catalogo 2026 <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
-          </div>
-        </a>
 
-        <a href="assets/docs/CATALOGO 25-26.pdf" class="ed-card" target="_blank" rel="noopener">
+            <div class="ed-card-actions">
+              <a
+                href="assets/docs/catalogo 2026.pdf"
+                class="ed-card-btn"
+                target="_blank"
+                rel="noopener"
+              >
+                Sfoglia il catalogo 2026
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a
+                href="argonauta.html"
+                class="ed-card-btn ed-card-btn-outline"
+                target="_blank"
+                rel="noopener"
+              >
+                Scopri di più
+                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+
+          </div>
+        </article>
+
+        <article class="ed-card">
           <div class="ed-card-image"><img src="assets/img/3-riviste.webp" alt="Riviste Euroedizioni Torino" loading="lazy"></div>
           <div class="ed-card-body">
             <span class="ed-card-number">02 / EDITORIAL DESIGN</span>
             <h3>Euroedizioni</h3>
             <p class="ed-card-description">Casa editrice specializzata in problemi organizzativi e gestionali delle scuole. Impagino riviste mensili e manuali, gestisco i siti web e preparo i materiali per corsi e convegni, traducendo contenuti tecnici e normativi in pagine chiare e leggibili.</p>
             <p class="ed-card-meta">Riviste · Manuali · Siti web · Materiali per corsi</p>
-            <span class="ed-card-cta">Sfoglia il catalogo 2025-26 <i class="bi bi-arrow-right" aria-hidden="true"></i></span>
+
+            <div class="ed-card-actions">
+              <a
+                href="assets/docs/CATALOGO 25-26.pdf"
+                class="ed-card-btn"
+                target="_blank"
+                rel="noopener"
+              >
+                Sfoglia il catalogo 2025-26
+                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a
+                href="https://www.euroedizioni-shop.it"
+                class="ed-card-btn ed-card-btn-outline"
+                target="_blank"
+                rel="noopener"
+              >
+                Visita il sito
+                <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+              </a>
+            </div>
+
           </div>
-        </a>
+        </article>
 
       </div>
     </div>

@@ -16,30 +16,175 @@
   <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/scss/main.css">
 <style>
-  /* immagini della griglia sempre allineate sulla stessa riga */
+
   .case-grid > .case-fig,
   .case-grid > .case-fig + .case-fig {
     margin: 0;
   }
 
-  /* più aria tra testo e immagini */
   .case-block .case-text + .case-grid,
   .case-block .case-text + .case-fig {
     margin-top: 2.5rem;
   }
 
-  /* smartphone allineato a destra, che esce dal bordo dello schermo */
+  .ls-hero {
+    --ls-dark: #41160A;
+    --ls-head: "Fraunces", serif;
+    --ls-body: "Epilogue", sans-serif;
+    background: #fff;
+    color: var(--ls-dark);
+    padding: 4.5rem 0 5.5rem;
+  }
+
+  .ls-hero p { margin-left: 0; margin-right: 0; max-width: none; }
+  .ls-hero figure { margin: 0; }
+  .ls-hero h1 { color: var(--ls-dark); }
+
+  .ls-breadcrumb {
+    font-size: .85rem;
+    color: #777;
+    margin-bottom: 3rem;
+  }
+
+  .ls-breadcrumb a { color: var(--ls-dark); }
+  .ls-breadcrumb a:hover { color: #007A78; }
+
+  .ls-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .ls-title {
+    font-family: var(--ls-head);
+    font-size: clamp(2.6rem, 6vw, 4.8rem);
+    line-height: .92;
+    letter-spacing: -.03em;
+    font-weight: 700;
+    text-transform: none;
+    margin: 0 0 1.75rem;
+  }
+
+  .ls-lead {
+    font-family: var(--ls-body);
+    font-size: 1.15rem;
+    line-height: 1.5;
+    max-width: 34ch !important;
+    margin: 0 0 2.5rem;
+  }
+
+  .ls-meta {
+    margin: 0;
+    padding-top: 1.75rem;
+    border-top: 1px solid #DCDAD5;
+    display: grid;
+    gap: 1.1rem;
+    max-width: 420px;
+  }
+
+  .ls-meta dt {
+    font-size: .85rem;
+    font-weight: 400;
+    color: #777;
+  }
+
+  .ls-meta dd {
+    margin: .15rem 0 0;
+    font-size: .95rem;
+    line-height: 1.55;
+  }
+
+  .ls-meta a {
+    color: #007A78;
+    border-bottom: 1px solid currentColor;
+  }
+
+  .ls-meta a:hover,
+  .ls-meta a:focus-visible {
+    color: #1BA38C;
+  }
+
+  .ls-hero-logo {
+    width: min(380px, 100%);
+    height: auto;
+    display: block;
+    margin-left: auto;
+  }
+
+  @media (max-width: 991px) {
+
+    .ls-hero-grid {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+
+    .ls-hero-logo {
+      width: min(240px, 100%);
+      margin: 0;
+    }
+  }
+
+  @media (max-width: 576px) {
+
+    .ls-hero { padding-top: 3rem; }
+  }
+
   .case { overflow-x: clip; }
+
+  .icone-stage {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+
+  .icone-row {
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 1.5rem;
+  }
+
+  .icone-row img {
+    height: 6rem;
+    width: auto;
+  }
+
   .case-fig-phone {
+    flex: 0 0 auto;
     display: flex;
     justify-content: flex-end;
     margin-right: calc(50% - 50vw);
   }
+
   .case-fig-phone .case-img {
     width: 600px;
     max-width: 60vw;
     height: auto;
     margin-right: -80px;
+  }
+
+  @media (max-width: 767.98px) {
+
+    .icone-stage {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .icone-row img {
+      height: 4rem;
+    }
+
+    .case-fig-phone {
+      margin-right: 0;
+    }
+
+    .case-fig-phone .case-img {
+      max-width: 100%;
+      margin-right: 0;
+    }
   }
 </style>
 </head>
@@ -96,57 +241,76 @@
     </div>
   </nav>
 
-  <main class="case">
+    <!-- HERO -->
+
+  <section class="ls-hero">
+
     <div class="container">
 
-      <p class="case-breadcrumb" data-reveal>
-        <a href="index.html">Home</a> › <a href="design.html">Design</a> › IncluDO
+      <p class="ls-breadcrumb">
+        <a href="index.html">Home</a> › <a href="design.html">Design</a> › <span>IncluDO</span>
       </p>
 
-      <header class="case-head">
-        <h1 data-reveal>IncluDO</h1>
-        <p class="case-services" data-reveal>Brand guidelines e identità visiva</p>
-        <dl class="case-meta" data-reveal>
-          <div>
-            <dt>Ambito</dt>
-            <dd>Brand identity</dd>
-          </div>
-         
-          <div>
-            <dt>Strumenti</dt>
-            <dd>Canva, Illustrator, InDesign, Photoshop</dd>
-          </div>
-        </dl>
-        <p class="case-lead" data-reveal>
-          Il mestiere di includere: un'identità per chi insegna a fare e per chi ricomincia 
-          imparando.
-        </p>
-        <section class="case-block">
-        <div class="case-text">
-        
-          <p>
-            <a
-              href="assets/docs/Progetto Grafica UX UI.pdf"
-              class="btn"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Scarica le brand guidelines complete
-            </a>
-          </p>
-        </div>
-      </section>
-      </header>
+      <div class="ls-hero-grid">
 
+        <div>
+
+          <h2 class="ls-title" data-type>IncluDO</h2>
+
+          <p class="ls-lead" data-reveal style="--d:200ms">
+            Il mestiere di includere: un'identità per chi insegna a fare e per chi ricomincia imparando.
+          </p>
+
+          <dl class="ls-meta" data-reveal-group>
+            <div>
+              <dt>Ambito</dt>
+              <dd>Brand identity, social media</dd>
+            </div>
+            <div>
+              <dt>Cliente</dt>
+              <dd>IncluDO, ente di formazione</dd>
+            </div>
+            <div>
+              <dt>Strumenti</dt>
+              <dd>InDesign, Illustrator, Photoshop, Canva</dd>
+            </div>
+            <div>
+              <dt>Download</dt>
+              <dd><a href="assets/docs/Progetto Grafica UX UI.pdf" target="_blank" rel="noopener noreferrer">Scarica brand guidelines (PDF)</a></dd>
+            </div>
+          </dl>
+
+        </div>
+
+        <figure data-reveal style="--d:200ms">
+          <img
+            src="assets/img/includo-logo-marrone.webp"
+            alt="Logo IncluDO: un ago in un cerchio, il filo"
+            class="ls-hero-logo"
+            loading="eager"
+          >
+        </figure>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <main class="case">
+    <div class="container">
 
       <section class="case-block">
         <div class="case-text">
           <div>
-            <p>
-              <strong>Mission</strong><br>Creare percorsi di formazione professionale 
+            <h2>
+             Mission </h2>
+             <h5><br>Creare percorsi di formazione professionale 
               per migranti e persone svantaggiate per includerle nel mondo del lavoro e 
               salvare mestieri centenari.
-            </p>
+             </h5>
+             <br>
             <p>
               IncluDO offre dei veri e propri percorsi professionali sviluppati con 
               artigiani del luogo che hanno l'obiettivo di tramandare il loro mestiere. 
@@ -157,11 +321,13 @@
             </p>
           </div>
           <div>
-            <p>
-              <strong>Vision</strong><br>Far sì che le persone abbiano un punto di riferimento
+            <h2>Vision</h2>
+            <h5>
+              <br>Far sì che le persone abbiano un punto di riferimento
                nella formazione di mestieri che stanno scomparendo, rendendoli inclusivi per 
                i migranti e per i soggetti in riabilitazione sociale.
-            </p>
+            </h5>
+            <br>
             <p>
               IncluDO nasce dall'esigenza di una coppia di professionisti che provengono
                dal mondo no profit di creare un punto di riferimento per i migranti e per 
@@ -209,28 +375,26 @@
       </section>
 
       <section class="case-block">
-        <h4 data-reveal>Sviluppo del logo</h4>
+        <h2 data-reveal>Sviluppo del logo</h2>
         <div class="case-text">
           <div>
+             <h4>
+             Manualità : Ago = Unione : Filo </h4>
+          
             <p>
-              Manualità : Ago = Unione : Filo
-            </p>
-            <p>
-              Il logo deriva da una mia associazione tra il termine <strong>unione</strong>, che rispecchia la mission dell'ente, ovvero creare una comunità inclusiva che permetta ai giovani migranti e alle persone più svantaggiate di sentirsi parte della società e di stare insieme, e il termine <strong>manualità</strong>, ciò che contraddistingue i tradizionali mestieri centenari, perché la loro salvaguardia è la vision dell'ente.
-            </p>
+              Il logo deriva da una mia associazione tra il termine <strong>unione</strong>, che rispecchia la mission dell'ente, e il termine <strong>manualità</strong>, ciò che contraddistingue i tradizionali mestieri centenari, perché la loro salvaguardia è la vision dell'ente.
+           Partendo dunque da <strong>ago e filo</strong>, un'immagine che rappresenta 
+              entrambi i termini (unione e manualità) ho creato il logo di IncluDO.  </p>
           </div>
           <div>
             <p>
-              Partendo dunque da <strong>ago e filo</strong>, un'immagine che rappresenta 
-              entrambi i termini (unione e manualità) ho creato il logo di IncluDO. 
+              
               La semplificazione del logo rende l'ago e il filo due elementi dalla forma 
               circolare che trasmette sicurezza, armonia e connessione.
-            </p>
-            <p>
-              Con questo logo ho voluto esprimere la necessità di <strong>ricucire</strong>. 
-              Ricucire il legame tra società e tradizione, ricucire il rapporto tra i giovani 
-              e il lavoro, ricucire la connessione tra le botteghe di paese e i negozi di città, 
-              ricucire il bisogno di imparare a fare con la volontà di insegnare a fare.
+            
+              Con questo logo ho voluto esprimere la necessità di <strong>ricucire</strong> il legame tra società e tradizione, il rapporto tra i giovani 
+              e il lavoro, la connessione tra le botteghe di paese e i negozi di città, 
+            il bisogno di imparare a fare con la volontà di insegnare a fare.
             </p>
           </div>
         </div>
@@ -263,7 +427,15 @@
       </section>
 
       <section class="case-block">
-        <h4 data-reveal>Color Palette</h4>
+        <h2 data-reveal>Color Palette</h2>
+        <div class="case-text">
+          <div>
+            <p>
+              I colori primari sono quattro toni di marrone, dal più scuro al più chiaro, per richiamare
+              artigianalità e materia, terra. I secondari sono invece un verde e il bianco: accenti che coinvolgono i "cciovani".
+            </p>
+          </div>
+        </div>
           <figure class="case-fig">
           <img
             class="case-img case-sm"
@@ -283,16 +455,16 @@
       </section>
 
       <section class="case-block">
-        <h4 data-reveal>Tipografia</h4>
+        <h2 data-reveal>Tipografia</h2>
         <div class="case-text">
           <div>
-            <p>
-              <strong>Gill Sans</strong><br>Titoli e sottotitoli.
+            <h5>
+              Gill Sans</h5> <p> Titoli e sottotitoli.
             </p>
           </div>
           <div>
-            <p>
-              <strong>Garamond</strong><br>Testi.
+            <h5>
+             Garamond</h5> <p> Testi.
             </p>
           </div>
         </div>
@@ -307,20 +479,42 @@
       </section>
 
       <section class="case-block">
-        <h4 data-reveal>Icone</h4>
+        <h2 data-reveal>Icone</h2>
         <div class="case-text">
           <div>
+            <h5>Icone testimonianze</h5>
             <p>
-              <strong>Icone testimonianze</strong><br>In aggiunta ho progettato due ulteriori icone che rimandano a dei video per permettere di familiarizzare e comprendere meglio le esperienze che si possono vivere con IncluDO: l'icona video per le testimonianze degli artigiani che raccontano i loro workshop, mentre l'omino per le testimonianze dei giovani che si sono affidati a IncluDO e che ora lavorano.
-            </p><br>
+              In aggiunta alle icone standard, ho progettato due ulteriori icone che rimandano a dei video per permettere di familiarizzare e comprendere meglio le esperienze che si possono vivere con IncluDO: l'icona video per le testimonianze degli artigiani che raccontano i loro workshop, mentre l'omino per le testimonianze dei giovani che si sono affidati a IncluDO e che ora lavorano.
+            </p>
           </div>
           <div>
+            <h5>Trova la bottega più vicina a te</h5>
             <p>
-              <strong>Trova la bottega più vicina a te</strong><br>Col fine di favorire la rinascita delle botteghe dei paesi, evidenzierei la loro visibilità tramite una mappa sul sito che aiuta ad orientarsi e trovare la bottega artigianale più utile e vicina per il cliente in quel momento. Quindi ho creato l'icona Trova la bottega più vicina a te: l'ago del logo si trasforma in un indicatore di mappa.
+              Col fine di favorire la rinascita delle botteghe dei paesi, evidenzierei la loro visibilità tramite una mappa sul sito che aiuta ad orientarsi e trovare la bottega artigianale più utile e vicina per il cliente in quel momento. Quindi ho creato l'icona Trova la bottega più vicina a te: l'ago del logo si trasforma in un indicatore di mappa.
             </p>
           </div>
         </div>
-       
+
+        <div class="icone-stage">
+
+          <div class="icone-row">
+            <img
+              src="assets/img/includo-icona-video.webp"
+              alt="Icona video: testimonianze degli artigiani"
+              loading="lazy"
+            >
+            <img
+              src="assets/img/includo-icona-omino.webp"
+              alt="Icona omino: testimonianze dei giovani"
+              loading="lazy"
+            >
+            <img
+              src="assets/img/includo-icona-mappa.webp"
+              alt="Icona Trova la bottega più vicina a te"
+              loading="lazy"
+            >
+          </div>
+
           <figure class="case-fig case-fig-phone">
             <img
               class="case-img case-sm"
@@ -329,11 +523,20 @@
               loading="lazy"
             >
           </figure>
+
+        </div>
       </section>
 
       <section class="case-block">
-        <h4 data-reveal>Social media</h4>
-       
+        <h2 data-reveal>Social media</h2>
+        <div class="case-text">
+          <div>
+            <h5>Facebook, Instagram e YouTube</h5>
+            <p>
+              Gli artigiani che raccontano i loro workshop, le testimonianze dei giovani, tutte le altre attività, a formato di click.
+            </p>
+          </div>
+        </div>
         <figure class="case-fig">
           <img
             class="case-img case-sm"

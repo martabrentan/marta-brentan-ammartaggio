@@ -24,6 +24,99 @@
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=erode@400,401,500,700&f[]=satoshi@300,400,401,500,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/scss/main.css">
+<style>
+
+.ls-hero {
+    --ls-dark: #2E1A33;
+    --ls-head: "Fraunces", serif;
+    --ls-body: "Epilogue", sans-serif;
+    color: var(--ls-dark);
+    padding: 1rem 0 4rem;
+  }
+
+  .ls-hero p { margin-left: 0; margin-right: 0; max-width: none; }
+  .ls-hero figure { margin: 0; }
+  .ls-hero h1 { color: var(--ls-dark); }
+
+  .ls-breadcrumb {
+    font-size: .85rem;
+    color: #777;
+    margin-bottom: 3rem;
+  }
+
+  .ls-breadcrumb a { color: var(--ls-dark); }
+  .ls-breadcrumb a:hover { color: #007A78; }
+
+  .ls-hero-grid {
+    display: grid;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .ls-title {
+    font-family: var(--ls-head);
+    font-size: clamp(2.6rem, 6vw, 4.8rem);
+    line-height: .92;
+    letter-spacing: -.03em;
+    font-weight: 700;
+    text-transform: none;
+    margin: 0 0 1.75rem;
+  }
+
+  .ls-lead {
+    font-family: var(--ls-body);
+    font-size: 1.15rem;
+    line-height: 1.5;
+    max-width: 34ch !important;
+    margin: 0 0 2.5rem;
+  }
+
+  .ls-meta {
+    margin: 0;
+    padding-top: 1.75rem;
+    border-top: 1px solid #DCDAD5;
+    display: grid;
+    gap: 1.1rem;
+    max-width: 420px;
+  }
+
+  .ls-meta dt {
+    font-size: .85rem;
+    font-weight: 400;
+    color: #777;
+  }
+
+  .ls-meta dd {
+    margin: .15rem 0 0;
+    font-size: .95rem;
+    line-height: 1.55;
+  }
+
+  .ls-meta a {
+    color: #007A78;
+    border-bottom: 1px solid currentColor;
+  }
+
+  .ls-meta a:hover,
+  .ls-meta a:focus-visible {
+    color: #1BA38C;
+  }
+
+  .ls-hero { margin-bottom: 7rem; }
+
+  .ls-hero-grid { grid-template-columns: minmax(0, 1fr) minmax(200px, 260px); }
+
+  @media (max-width: 991px) {
+
+    .ls-hero { margin-bottom: 5rem; }
+
+    .ls-hero-grid {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+  }
+
+</style>
 </head>
 
 
@@ -81,27 +174,44 @@
   <main class="case filo-page" data-thread>
     <div class="container">
 
-      <p class="case-breadcrumb" data-reveal><a href="index.html">Home</a> › <a href="design.html">Design</a> › Filo</p>
+      <!-- HERO -->
 
-      <div class="filo-hero">
+      <section class="ls-hero">
 
-        <header class="case-head">
-          <h1 data-reveal>Filo</h1>
-          <p class="case-services" data-reveal>Personal branding, brand guidelines, sito web</p>
-          <dl class="case-meta" data-reveal>
-            <div><dt>Ambito</dt><dd>Design</dd></div>
-            <div><dt>Cliente</dt><dd>Laura Fanfani, consulente filosofica</dd></div>
-            <div><dt>Anno</dt><dd>2026</dd></div>
+        <p class="ls-breadcrumb">
+          <a href="index.html">Home</a> › <a href="design.html">Design</a> › <span>Filo</span>
+        </p>
+
+        <div class="ls-hero-grid">
+
+          <div>
+
+            <h1 class="ls-title" data-type>Filo</h1>
+
+            <p class="ls-lead" data-reveal style="--d:200ms">
+              Un filo da cui ripartire. Filo è il sistema visivo del sito di Laura Fanfani, consulente filosofica.
+            </p>
+
+          <dl class="ls-meta" data-reveal-group>
+            <div>
+              <dt>Ambito</dt>
+              <dd>Personal branding, brand guidelines, sito web</dd>
+            </div>
+            <div>
+              <dt>Cliente</dt>
+              <dd>Laura Fanfani, consulente filosofica</dd>
+            </div>
+            <div>
+              <dt>Anno</dt>
+              <dd>2026</dd>
+            </div>
+            <div>
+              <dt>Download</dt>
+              <dd><a href="assets/docs/filo-brand-guidelines.pdf" target="_blank" rel="noopener noreferrer">Scarica brand guidelines (PDF)</a></dd>
+            </div>
           </dl>
-          <p class="case-lead" data-reveal>Un filo da cui ripartire. Filo è il sistema visivo del sito di Laura Fanfani, consulente filosofica.</p>
-          <a
-            href="assets/docs/filo-brand-guidelines.pdf"
-            class="btn mt-3"
-            download
-          >
-            Scarica il progetto (PDF)
-          </a>
-        </header>
+
+          </div>
 
         <div class="filo-logo-video" data-thread-start>
           <video
@@ -125,7 +235,9 @@
           </video>
         </div>
 
-      </div>
+        </div>
+
+      </section>
 
       <section class="case-block" data-thread-section>
         <h4 data-reveal>Il progetto</h4>

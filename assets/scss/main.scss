@@ -165,7 +165,6 @@ p {
     color: $color-text;
   }
 
-  /* il p globale è allineato a sinistra: qui lo centro */
   p {
     margin-left: auto;
     margin-right: auto;
@@ -355,7 +354,7 @@ p {
   .project-card .project-media img { transition: none; }
 }
 /* ==========================================================
-   WORKS INDEX — card grandi stile case study
+   WORKS INDEX 
 ========================================================== */
 
 .works-label {
@@ -430,7 +429,7 @@ p {
 }
 
 /* ========================================
-   PORTFOLIO — GLASS CARDS
+   PORTFOLIO
 ======================================== */
 
 .portfolio-areas {
@@ -708,7 +707,7 @@ p {
 }
 
 /* ========================================
-   ACCESSIBILITÀ — MOVIMENTO RIDOTTO
+   ACCESSIBILITÀ 
 ======================================== */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1326,9 +1325,6 @@ p {
    DARK SECTION + FOOTER
 ========================================================== */
 
-
-/* paragrafi centrati nelle sezioni con testo al centro:
-   il p globale è allineato a sinistra, qui lo centro */
 .bio p,
 .blog-promo p {
   margin-left: auto;
@@ -1893,11 +1889,10 @@ p {
 ========================================================== */
 
 $ease: cubic-bezier(.2, .7, .2, 1);
-$bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indietro: l'effetto rimbalzo */
+$bounce: cubic-bezier(.34, 1.56, .64, 1);  
 
 /* 1. RIVELAZIONE ALLO SCROLL
-   <h2 data-reveal>…</h2>
-   <ul data-reveal-group> … i figli entrano uno dopo l'altro … </ul> */
+  
 .js [data-reveal],
 .js [data-reveal-group] > * {
   opacity: 0;
@@ -1963,7 +1958,7 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
   stroke-dashoffset: 0;
 }
 
-/* 3. CARD CHE SI INCLINANO (hover, solo dove c'è un mouse) */
+/* 3. CARD */
 @media (hover: hover) {
   .area-card,
   .vo-card,
@@ -1983,17 +1978,13 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
 }
 /* ==========================================================
    PAGINE PROGETTO (case study)
-   Tutte le pagine progetto usano queste classi e basta:
-   stessi font, stessi colori e stessa formattazione del sito.
-   Cambiano solo testi e immagini.
-   Da incollare in fondo a main.scss
+
 ========================================================== */
 
 .case {
   padding: 2rem 0 5rem;
 }
 
-/* briciole di pane */
 .case-breadcrumb {
   max-width: none;
   margin: 0 0 1.5rem;
@@ -2004,7 +1995,6 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
   color: #007A78;
 }
 
-/* titolo: stesso stile dell'hero della home */
 .case-head h1 {
   font-family: "Fraunces", serif;
   font-size: clamp(2.2rem, 5vw, 3.5rem);
@@ -2013,7 +2003,6 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
   margin: 0 0 0.75rem;
 }
 
-/* riga dei servizi sotto il titolo */
 .case-services {
   font-family: "Epilogue", sans-serif;
   font-size: 1rem;
@@ -2022,7 +2011,6 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
   margin: 0 0 1.25rem;
 }
 
-/* dati essenziali: cliente, anno, ambito */
 .case-meta {
   display: flex;
   flex-wrap: wrap;
@@ -2046,7 +2034,6 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
   color: #333333;
 }
 
-/* paragrafo introduttivo */
 .case-lead {
   font-size: 1.15rem;
   line-height: 1.5;
@@ -2054,7 +2041,6 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
   margin: 0;
 }
 
-/* blocchi di testo: titolo a sinistra, paragrafi affiancati a destra */
 .case-block {
   margin-top: 3rem;
 }
@@ -2077,7 +2063,6 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
   margin-bottom: 0;
 }
 
-/* immagini: sono loro a parlare */
 .case-img {
   display: block;
   width: 100%;
@@ -2109,14 +2094,12 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
   margin-top: 1rem;
 }
 
-/* didascalia (facoltativa) */
 .case-caption {
   margin: 0.6rem 0 0;
   font-size: 0.85rem;
   color: #999999;
 }
 
-/* altri progetti */
 .case-more {
   margin-top: 4rem;
   text-align: center;
@@ -2142,7 +2125,6 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
   }
 }
 
-/* immagini ritagliate in 4:3 o in verticale, per griglie ordinate */
 .case-cover {
   aspect-ratio: 4 / 3;
   object-fit: cover;
@@ -2163,12 +2145,10 @@ $bounce: cubic-bezier(.34, 1.56, .64, 1);   /* supera il traguardo e torna indie
   object-fit: contain;
 }
 
-/* video (es. creazione del logo) */
 .case-video {
   background: #000;
 }
 
-/* le card "Altri progetti" restano quelle della home */
 .case-more-list .project-card {
   text-align: left;
 }
@@ -2184,7 +2164,6 @@ body::before {
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
 }
 
-/* rispetto per chi non vuole movimento */
 @media (prefers-reduced-motion: reduce) {
   .js [data-reveal],
   .js [data-reveal-group] > * {
@@ -2199,7 +2178,6 @@ body::before {
   .progettazione-card:hover, .ed-card:hover { transform: none !important; }
 }
 
-/* 5. CONFERMA DEL MODULO (testo in motion.js, modificabile con data-thanks-title / data-thanks-text sul <form>) */
 .form-thanks {
   text-align: center;
   max-width: 650px;
@@ -2262,16 +2240,16 @@ body::before {
 .about-photo{
   position:relative;
   width:min(100%,380px);
-  margin-top:40px;            /* spazio per la testa che esce dal cerchio */
+  margin-top:40px;            
 }
-.about-photo::before{          /* cerchio dietro */
+.about-photo::before{          
   content:"";
   position:absolute;
   left:50%;bottom:0;
   width:92%;aspect-ratio:1;
   transform:translateX(-50%);
   border-radius:50%;
-  background:#0f766e;          /* teal del sito: cambia con il tuo colore */
+  background:#0f766e;         
   z-index:0;
 }
 .about-photo .about-img{
@@ -2283,7 +2261,7 @@ body::before {
   object-fit:contain;
   border-radius: 0;
   box-shadow:none;
-  filter:drop-shadow(0 14px 24px rgba(0,0,0,.18));  /* segue il contorno della figura */
+  filter:drop-shadow(0 14px 24px rgba(0,0,0,.18));  
 }
 @media (max-width:991px){
   .about-photo{width:min(80%,320px);margin:24px auto 0}
@@ -2308,11 +2286,6 @@ summary {
   cursor: url('../img/cursor-mano-piccola-verde.svg') 9 1, pointer;
 }
 
-/* ==========================================================
-   UN SOLO RAGGIO, COME LA VIRGOLETTA SCURA DEL LOGO
-   Stesso raggio su card, bottoni, pills, tag e campi.
-   Vale anche per gli stili scritti dentro le singole pagine.
-========================================================== */
 
 .btn,
 button,
@@ -2343,7 +2316,7 @@ select,
   border-radius: 50% !important;
 }
 /* ==========================================================
-   AREA CARD: SENZA PILLS
+   AREA CARD: 
 ========================================================== */
 
 body .area-card .area-tags {
@@ -2355,16 +2328,14 @@ body .area-card h3 {
 }
 
 /* ==========================================================
-   CARD DELLE AREE: PILLS PIENE (non trasparenti)
-   Le parole restano, per far capire meglio il titolo.
-   L'etichetta in alto a destra ripeteva il titolo: nascosta.
+   CARD DELLE AREE: 
+
 ========================================================== */
 
 .portfolio-card-category {
   display: none;
 }
 
-/* Etichette da archivio: carta, bordo a penna, ombra piena, battute a macchina */
 .portfolio-card-tags span {
   padding: 0.35rem 0.6rem 0.3rem;
   border: 1.5px solid $color-text;
@@ -2387,7 +2358,7 @@ body .area-card h3 {
 }
 
 /* ==========================================================
-   CASE STUDY: computer e cellulare affiancati (pagina Filo)
+   CASE STUDY
 ========================================================== */
 
 .case-duo {
@@ -2410,7 +2381,6 @@ body .area-card h3 {
   }
 }
 
-/* cinque schermate mobile in fila (pagina Filo) */
 .case-grid-5 {
   grid-template-columns: repeat(5, minmax(0, 1fr));
   align-items: start;
@@ -2422,7 +2392,7 @@ body .area-card h3 {
 }
 
 /* ============================================================
-   FILO (case study): il filo continuo, hero con video, blocchi in codice
+   FILO (case study)
    ============================================================ */
 .case[data-thread] {
   position: relative;
@@ -2473,7 +2443,6 @@ body .area-card h3 {
   border-radius: 0;
 }
 
-/* pannello scuro "Notte" */
 .filo-panel {
   margin-top: 1.5rem;
   padding: 2.5rem;
@@ -2483,7 +2452,6 @@ body .area-card h3 {
   font-family: "Satoshi", "Epilogue", sans-serif;
 }
 
-/* tipografia */
 .filo-fonts {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2582,7 +2550,6 @@ body .area-card h3 {
   font-weight: 700;
 }
 
-/* palette: sei campioni in fila */
 .filo-swatches {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -2807,7 +2774,6 @@ body .area-card h3 {
   }
 }
 
-/* Filo: testo su due colonne esplicite (bottone sotto il primo paragrafo) */
 .case-text.case-text-split {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

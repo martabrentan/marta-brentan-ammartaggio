@@ -75,7 +75,12 @@
     .ai h2{font-size:clamp(1.9rem,3.4vw,2.8rem);font-weight:600;margin-bottom:1.25rem;line-height:1.2}
     .ai-lead{font-size:1.2rem!important;max-width:640px!important}
     .ai-hero{background:var(--ai-cream);padding:4.5rem 0 4rem}
-    .ai-breadcrumb{font-size:.85rem;color:#666;margin-bottom:3rem}
+    .ai .ai-breadcrumb{
+      font-size:.85rem;
+      line-height:1.5;
+      color:#777;
+      margin-bottom:3rem;
+    }
     .ai-breadcrumb a{color:#444}.ai-breadcrumb a:hover{color:var(--ai-green)}
     .ai-hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:center}
     .ai-title{font-size:clamp(2.8rem,5.6vw,4.8rem)!important;font-weight:600!important;line-height:1.05;letter-spacing:-.03em;margin-bottom:1.25rem}
@@ -113,10 +118,36 @@
     .ai-more-list{display:flex;flex-wrap:wrap;justify-content:center;gap:1.75rem}
     @media(max-width:991px){
       .ai-section{padding:4.5rem 0}
-      .ai-hero-grid,.ai-two{grid-template-columns:1fr}
+      .ai-two{grid-template-columns:1fr}
       .ai-cards{grid-template-columns:1fr}
       .ai-tools{grid-template-columns:repeat(2,1fr)}
-      .ai-mascot{order:-1}.ai-mascot img{max-width:240px}
+
+      /* mascotte a destra del testo anche su tablet e mobile */
+      .ai-hero-grid{
+        grid-template-columns:minmax(0,1fr) clamp(110px,28vw,220px);
+        column-gap:1.25rem;
+        row-gap:0;
+        align-items:center;
+      }
+      .ai-hero-grid > div:first-child{display:contents}
+      .ai-hero .ai-title{
+        grid-column:1;
+        grid-row:1;
+        font-size:clamp(2rem,7.4vw,3.4rem)!important;
+      }
+      .ai-hero .ai-lead{
+        grid-column:1;
+        grid-row:2;
+      }
+      .ai-mascot{
+        grid-column:2;
+        grid-row:1 / span 2;
+      }
+      .ai-mascot img{max-width:100%}
+      .ai-hero .ai-meta{
+        grid-column:1 / -1;
+        grid-row:3;
+      }
     }
     @media(max-width:576px){
       .ai-section{padding:3.5rem 0}.ai-hero{padding-top:3rem}
@@ -197,22 +228,28 @@
 <main class="ai">
 
   <!-- HERO -->
+   
   <section class="ai-hero">
     <div class="container">
+
       <p class="ai-breadcrumb"><a href="index.html">Home</a> › <a href="progettazione.html">Progettazione</a> › <span>Agenti AI per UX/UI</span></p>
+
       <div class="ai-hero-grid">
+
         <div>
           <h1 class="ai-title" data-reveal>Agenti <span><span class="scrib">AI<svg viewBox="0 0 300 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 7 C40 2, 80 11, 120 6 S220 3, 298 7"/></svg></span></span> per UX/UI Design</h1>
           <p class="ai-lead" data-reveal style="--d:200ms">Un chatbot intelligente al servizio dell'utente: un assistente per il sito di Ecodream Design.</p>
           <dl class="ai-meta" data-reveal-group>
             <div><dt>Ambito</dt><dd>Progettazione di un assistente AI conversazionale (mobile)</dd></div>
-
             <div><dt>Strumenti</dt><dd>Figma, Manus, Dovetail, Lovable, ChatGPT</dd></div>
-                  <div><dt>Anno</dt><dd>2025</dd></div>
+            <div><dt>Anno</dt><dd>2025</dd></div>
           </dl>
         </div>
+
         <figure class="ai-mascot" data-reveal style="--d:300ms"><img src="assets/img/ai-mascot.webp" alt="La mascotte dell'assistente: un piccolo robot verde con una foglia in testa" loading="eager"></figure>
+
       </div>
+
     </div>
   </section>
 

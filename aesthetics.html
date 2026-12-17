@@ -239,6 +239,90 @@
       .ae-phones { gap: 1rem; }
       .ae-phones .case-fig { width: 46%; }
     }
+
+    /* hero: stessa intestazione di Legale Scuola e ammartaggio */
+    .ls-hero {
+      --ls-dark: #2D2D2D;
+      --ls-head: "Fraunces", serif;
+      --ls-body: "Epilogue", sans-serif;
+      color: var(--ls-dark);
+      padding: 1rem 0 4rem;
+    }
+    .ls-hero p { margin-left: 0; margin-right: 0; max-width: none; }
+    .ls-hero figure { margin: 0; }
+    .ls-hero h1 { color: var(--ls-dark); }
+    .ls-breadcrumb {
+      font-size: .85rem;
+      color: #777;
+      margin-bottom: 3rem;
+    }
+    .ls-breadcrumb a { color: var(--ls-dark); }
+    .ls-breadcrumb a:hover { color: #007A78; }
+    .ls-hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+      gap: 4rem;
+      align-items: center;
+    }
+    .ls-title {
+      font-family: var(--ls-head);
+      font-size: clamp(2.2rem, 4.6vw, 3.8rem);
+      line-height: .98;
+      letter-spacing: -.03em;
+      font-weight: 700;
+      margin: 0 0 1.75rem;
+    }
+    .ls-lead {
+      font-family: var(--ls-body);
+      font-size: 1.15rem;
+      line-height: 1.5;
+      max-width: 34ch !important;
+      margin: 0 0 2.5rem;
+    }
+    .ls-meta {
+      margin: 0;
+      padding-top: 1.75rem;
+      border-top: 1px solid #DCDAD5;
+      display: grid;
+      gap: 1.1rem;
+      max-width: 420px;
+    }
+    .ls-meta dt {
+      font-size: .85rem;
+      font-weight: 400;
+      color: #777;
+    }
+    .ls-meta dd {
+      margin: .15rem 0 0;
+      font-size: .95rem;
+      line-height: 1.55;
+    }
+    .ls-meta a {
+      color: #007A78;
+      border-bottom: 1px solid currentColor;
+    }
+    .ls-meta a:hover,
+    .ls-meta a:focus-visible { color: #1BA38C; }
+    .ls-hero-duo {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+      align-items: center;
+    }
+    .ls-hero-duo img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    @media (max-width: 991px) {
+      .ls-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+    }
+    @media (max-width: 576px) {
+      .ls-hero { padding-bottom: 2.5rem; }
+    }
   </style>
 </head>
 
@@ -297,50 +381,71 @@
   <main class="case">
     <div class="container">
 
-      <p class="case-breadcrumb" data-reveal>
-        <a href="index.html">Home</a> › <a href="progettazione.html">Progettazione</a> › Aesthetics 4.0 ed Estetica 4.0
-      </p>
+      <!-- HERO -->
 
-      <header class="case-head">
-        <h1 data-reveal>Aesthetics 4.0 ed Estetica 4.0</h1>
-        <p class="case-services" data-reveal>Progettazione e sviluppo di due siti WordPress con Elementor Pro</p>
-        <dl class="case-meta" data-reveal>
-          <div><dt>Ambito</dt><dd>UX/UI Case Study e Visual Identity</dd></div>
-          <div><dt>Clienti</dt><dd>Aesthetics 4.0, Estetica 4.0</dd></div>
-        </dl>
-        <p class="case-lead" data-reveal>
-Visual Identity e progettazione di due siti web per un centro estetico e uno di distribuzione prodotti professionali.
+      <section class="ls-hero">
+
+        <p class="ls-breadcrumb">
+          <a href="index.html">Home</a> › <a href="progettazione.html">Progettazione</a> › <span>Aesthetics 4.0 ed Estetica 4.0</span>
         </p>
-      </header>
 
-      <a
-        href="assets/docs/Progetto Aesthetics 4.0 di Marta Brentan.pdf"
-        class="btn mt-3 mb-4"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Scarica il progetto (PDF)
-      </a>
+        <div class="ls-hero-grid">
 
-      <section class="case-block">
-        <div class="case-grid case-grid-2">
-          <figure class="case-fig">
-            <img
-              class="case-img"
-              src="assets/img/ax-laptop-estetica.webp"
-              alt="Il sito Estetica 4.0 su laptop"
-              loading="lazy"
-            >
-          </figure>
-          <figure class="case-fig">
-            <img
-              class="case-img"
-              src="assets/img/ax-laptop-aesthetics.webp"
-              alt="Il sito Aesthetics 4.0 su laptop"
-              loading="lazy"
-            >
-          </figure>
+          <div>
+
+            <h1 class="ls-title" data-type>Aesthetics 4.0 ed Estetica 4.0</h1>
+
+            <p class="ls-lead" data-reveal style="--d:200ms">
+              Visual Identity e progettazione di due siti web per un centro estetico e uno di distribuzione prodotti professionali.
+            </p>
+
+            <dl class="ls-meta" data-reveal-group>
+              <div>
+                <dt>Ambito</dt>
+                <dd>UX/UI Case Study e Visual Identity</dd>
+              </div>
+              <div>
+                <dt>Clienti</dt>
+                <dd>Aesthetics 4.0, Estetica 4.0</dd>
+              </div>
+              <div>
+                <dt>Strumenti</dt>
+                <dd>WordPress, Elementor Pro, Figma</dd>
+              </div>
+              <div>
+                <dt>Online</dt>
+                <dd>
+                  <a href="http://www.estetica40.pro" target="_blank" rel="noopener noreferrer">estetica40.pro</a>,
+                  <a href="http://www.aesthetics40.it" target="_blank" rel="noopener noreferrer">aesthetics40.it</a>
+                </dd>
+              </div>
+              <div>
+                <dt>Download</dt>
+                <dd><a href="assets/docs/Progetto Aesthetics 4.0 di Marta Brentan.pdf" target="_blank" rel="noopener noreferrer">Scarica il progetto (PDF)</a></dd>
+              </div>
+            </dl>
+
+          </div>
+
+          <div class="ls-hero-duo" data-reveal style="--d:200ms">
+            <figure>
+              <img
+                src="assets/img/ax-laptop-estetica.webp"
+                alt="Il sito Estetica 4.0 su laptop"
+                loading="eager"
+              >
+            </figure>
+            <figure>
+              <img
+                src="assets/img/ax-laptop-aesthetics.webp"
+                alt="Il sito Aesthetics 4.0 su laptop"
+                loading="eager"
+              >
+            </figure>
+          </div>
+
         </div>
+
       </section>
 
 

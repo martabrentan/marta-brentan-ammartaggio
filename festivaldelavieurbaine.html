@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="4c1b0c3f-aaba-4fc2-b9ed-9b2bc33517dc" data-blockingmode="auto" type="text/javascript"></script>
+  <meta charset="UTF-8" />
+  <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__motion)document.documentElement.classList.remove('js')},3000)</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Festival de la vie urbaine – Sito web | Marta Brentan</title>
+  <meta name="description" content="Festival de la vie urbaine: sito web one-page del festival di Ixelles, Bruxelles, in inglese, francese e olandese.">
+  <meta name="keywords" content="Marta Brentan, UX design, UI design, web design, Figma, HTML, CSS, GSAP, portfolio, design">
+  <meta name="author" content="Marta Brentan">
+  <meta name="theme-color" content="#007A78">
+  <link rel="icon" href="assets/icons/LOGO-ico.ico" type="image/x-icon">
+
+  <meta property="og:title" content="Festival de la vie urbaine – Sito web | Marta Brentan">
+  <meta property="og:description" content="Festival de la vie urbaine: sito web one-page del festival di Ixelles, Bruxelles, in inglese, francese e olandese.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ammartaggio.com/assets/img/fv-hero.webp">
+  <meta property="og:image:alt" content="La homepage del sito del Festival de la vie urbaine">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/scss/main.css">
+<style>
+  .ls-hero {
+    --ls-dark: #333333;
+    --ls-head: "Fraunces", serif;
+    --ls-body: "Epilogue", sans-serif;
+    color: var(--ls-dark);
+    padding: 1rem 0 4rem;
+  }
+
+  .ls-hero p { margin-left: 0; margin-right: 0; max-width: none; }
+  .ls-hero figure { margin: 0; }
+  .ls-hero h1 { color: var(--ls-dark); }
+
+  .ls-breadcrumb {
+    font-size: .85rem;
+    color: #777;
+    margin-bottom: 3rem;
+  }
+
+  .ls-breadcrumb a { color: var(--ls-dark); }
+  .ls-breadcrumb a:hover { color: #007A78; }
+
+  .ls-hero-grid {
+    display: grid;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .ls-title {
+    font-family: var(--ls-head);
+    font-size: clamp(2.6rem, 6vw, 4.8rem);
+    line-height: .92;
+    letter-spacing: -.03em;
+    font-weight: 700;
+    text-transform: none;
+    margin: 0 0 1.75rem;
+  }
+
+  .ls-lead {
+    font-family: var(--ls-body);
+    font-size: 1.15rem;
+    line-height: 1.5;
+    max-width: 34ch !important;
+    margin: 0 0 2.5rem;
+  }
+
+  .ls-meta {
+    margin: 0;
+    padding-top: 1.75rem;
+    border-top: 1px solid #DCDAD5;
+    display: grid;
+    gap: 1.1rem;
+    max-width: 420px;
+  }
+
+  .ls-meta dt {
+    font-size: .85rem;
+    font-weight: 400;
+    color: #777;
+  }
+
+  .ls-meta dd {
+    margin: .15rem 0 0;
+    font-size: .95rem;
+    line-height: 1.55;
+  }
+
+  .ls-meta a {
+    color: #007A78;
+    border-bottom: 1px solid currentColor;
+  }
+
+  .fv-link {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #007A78;
+    font-weight: 600;
+    border-bottom: 1px solid currentColor;
+  }
+
+  .fv-link:hover,
+  .fv-link:focus-visible {
+    color: #1BA38C;
+  }
+
+  .fv-link i {
+    margin-left: .25rem;
+    font-size: .85em;
+  }
+
+  .ls-meta a:hover,
+  .ls-meta a:focus-visible {
+    color: #1BA38C;
+  }
+
+  .ls-hero { margin-bottom: 7rem; }
+
+  .ls-hero-grid { grid-template-columns: minmax(0, 1fr) minmax(200px, 260px); }
+
+  @media (max-width: 991px) {
+
+    .ls-hero { margin-bottom: 5rem; }
+
+    .ls-hero-grid {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+  }
+
+
+  /* mockup nell'hero: portatile con il telefono davanti */
+  .ls-hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  }
+
+  .fv-mockups {
+    position: relative;
+    padding-bottom: 8%;
+  }
+
+  .fv-mockups img {
+    display: block;
+    height: auto;
+  }
+
+  .fv-mockup-mac {
+    width: 88%;
+  }
+
+  .fv-mockup-mobile {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 24%;
+  }
+
+  @media (max-width: 991px) {
+    .ls-hero-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* aria tra testo e immagini */
+  .case-block .case-text + .case-grid,
+  .case-block .case-text + .case-fig {
+    margin-top: 2.5rem;
+  }
+
+  .case-grid > .case-fig,
+  .case-grid > .case-fig + .case-fig {
+    margin: 0;
+  }
+
+  /* opzioni a pagina intera: si scorrono dentro il riquadro */
+  .fv-scroll {
+    max-height: 640px;
+    overflow-y: auto;
+    border: 1px solid #DCDAD5;
+    border-radius: 12px;
+    scrollbar-width: thin;
+  }
+
+  .fv-scroll .case-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0;
+  }
+
+  .fv-scroll:focus-visible {
+    outline: 2px solid #007A78;
+    outline-offset: 3px;
+  }
+
+  @media (max-width: 768px) {
+    .fv-scroll {
+      max-height: 480px;
+    }
+  }
+
+  /* le insegnanti restano subito sotto la scheda del sabato, anche su mobile */
+  @media (max-width: 768px) {
+    .fv-teachers {
+      order: -1;
+    }
+  }
+
+  /* video della motion */
+  .fv-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #111;
+  }
+
+  /* didascalie delle due opzioni */
+  .fv-option figcaption {
+    margin-top: .6rem;
+    font-size: .85rem;
+    color: #777;
+  }
+
+  /* schermate da telefono: quattro in riga, due su mobile */
+  .fv-phones {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .fv-phones .case-img {
+    border: 1px solid #DCDAD5;
+    border-radius: 18px;
+  }
+
+  @media (max-width: 768px) {
+    .fv-phones {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+
+</style>
+</head>
+
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white py-3">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="assets/img/LOGO.png" alt="Logo Marta Brentan" height="36">
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+            
+      <li class="nav-item"><a class="nav-link" href="chi-sono.html">Chi sono</a></li>
+<li class="nav-item"><a class="nav-link" href="progetti.html">Progetti</a></li>
+<li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+<li class="nav-item"><a class="nav-link" href="contatti.html">Contatti</a></li>
+
+<li class="nav-item d-none d-lg-block ms-lg-3">
+  <a class="btn btn-primary" href="assets/docs/Portfolio Marta Brentan.pdf" target="_blank">
+    Scarica Portfolio
+  </a>
+</li>
+
+<li class="nav-item d-none d-lg-block ms-2">
+  <a class="btn custom-outline" href="assets/docs/CV Marta Brentan.pdf" target="_blank">
+    Scarica CV
+  </a>
+</li>
+
+          <!-- MOBILE icons -->
+          <li class="nav-item d-lg-none">
+            <a class="nav-link" href="assets/docs/Portfolio Marta Brentan.pdf" target="_blank">
+              <i class="bi bi-download me-2"></i> Portfolio
+            </a>
+          </li>
+
+          <li class="nav-item d-lg-none">
+            <a class="nav-link" href="assets/docs/CV Marta Brentan.pdf" target="_blank">
+              <i class="bi bi-download me-2"></i> CV
+            </a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="case">
+    <div class="container">
+
+      <!-- HERO -->
+
+      <section class="ls-hero">
+
+        <p class="ls-breadcrumb">
+          <a href="index.html">Home</a> › <a href="progettazione.html">Progettazione</a> › <span>Festival de la vie urbaine</span>
+        </p>
+
+        <div class="ls-hero-grid">
+
+          <div>
+
+            <h1 class="ls-title" data-type>Festival de la vie urbaine</h1>
+
+            <p class="ls-lead" data-reveal style="--d:200ms">
+              Un festival di cinema, teatro e scrittura a Ixelles, Bruxelles. Ho progettato il suo sito one-page e l'ho messo online, in tre lingue.
+            </p>
+
+          <dl class="ls-meta" data-reveal-group>
+            <div>
+              <dt>Ambito</dt>
+              <dd>Sito web one-page</dd>
+            </div>
+            <div>
+              <dt>Cliente</dt>
+              <dd>Aurora Grazioli, Festival de la vie urbaine</dd>
+            </div>
+            <div>
+              <dt>Anno</dt>
+              <dd>2026</dd>
+            </div>
+            <div>
+              <dt>Strumenti</dt>
+              <dd>Figma, HTML, CSS, JavaScript, GSAP, GitHub, Netlify</dd>
+            </div>
+            <div>
+              <dt>Sito</dt>
+              <dd><a href="https://festivaldelavieurbaine.com" target="_blank" rel="noopener noreferrer">festivaldelavieurbaine.com</a></dd>
+            </div>
+          </dl>
+
+          </div>
+
+          <figure class="fv-mockups" data-reveal>
+            <img
+              class="fv-mockup-mac"
+              src="assets/img/fv-mockup-mac.webp"
+              alt="La homepage del Festival de la vie urbaine su un portatile"
+              width="1600"
+              height="1008"
+              loading="eager"
+            >
+            <img
+              class="fv-mockup-mobile"
+              src="assets/img/fv-mockup-mobile.webp"
+              alt="La homepage del Festival de la vie urbaine su telefono"
+              width="520"
+              height="1016"
+              loading="eager"
+            >
+          </figure>
+
+        </div>
+
+      </section>
+
+      <section class="case-block">
+        <h4 data-reveal>Il progetto</h4>
+        <div class="case-text">
+          <p>
+            Il Festival de la vie urbaine si svolge a Ixelles, Bruxelles, tra febbraio e marzo 2027: una serata di cortometraggi, laboratori di teatro e di scrittura, attività per bambini. 
+            Lo organizza Aurora Grazioli, mia amica, che mi ha chiesto un sito semplice, in cui chi arriva trova subito <strong>il programma</strong> e può iscriversi.<br>
+            Testi e identità visiva, dal poster ai colori, li aveva già scelti lei: il mio lavoro è stato <strong>portarli nel digitale</strong>.
+          </p>
+          <p>
+            Ho disegnato le pagine in Figma e ho seguito lo sviluppo passo per passo. Il codice in HTML, CSS e JavaScript è stato scritto <strong>con il supporto dell'AI</strong>: io decidevo struttura, comportamenti e dettagli, e controllavo ogni modifica sul sito.<br>
+            Il codice è su GitHub e il sito è pubblicato su Netlify, con il dominio festivaldelavieurbaine.com.
+          </p>
+        </div>
+        <figure class="case-fig">
+          <img
+            class="case-img"
+            src="assets/img/fv-hero.webp"
+            alt="La homepage del sito: la scritta Festival de la VIE URBAINE sulla foto in bianco e nero di una piazza di Ixelles, con tre segni arancioni"
+            loading="lazy"
+          >
+        </figure>
+      </section>
+
+      <section class="case-block">
+        <h4 data-reveal>Tre opzioni in Figma</h4>
+        <div class="case-text">
+          <p>
+            Per il sito ho proposto <strong>tre opzioni</strong> in Figma, tutte costruite sui colori e sui testi del festival. Aurora ha scelto la terza.<br>
+            Per l'header ho poi preparato due varianti: nella A il titolo sta su due righe della stessa dimensione; nella B le parole crescono e tornano <strong>
+                i tre segni arancioni del poster</strong>. Aurora ha scelto la B.
+          </p>
+          <a
+            href="https://www.figma.com/design/qFQVm46OoG2jlb26hTGW2Q/Festival-vie-urbaine-website?t=KP0fbvhq7faRPCUl-0"
+            class="fv-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Guarda i prototipi su Figma <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+        <div class="case-grid case-grid-3">
+          <figure class="case-fig fv-option">
+            <div class="fv-scroll" tabindex="0" aria-label="Opzione 1, pagina intera: scorri per vederla tutta">
+              <img
+                class="case-img"
+                src="assets/img/fv-opzione-1.webp"
+                alt="Opzione 1 in Figma: la pagina intera su fondo chiaro, con il titolo grigio sulla foto"
+                loading="lazy"
+              >
+            </div>
+            <figcaption>Opzione 1</figcaption>
+          </figure>
+          <figure class="case-fig fv-option">
+            <div class="fv-scroll" tabindex="0" aria-label="Opzione 2, pagina intera: scorri per vederla tutta">
+              <img
+                class="case-img"
+                src="assets/img/fv-opzione-2.webp"
+                alt="Opzione 2 in Figma: la pagina intera su fondo nero, con il titolo arancione sulla foto"
+                loading="lazy"
+              >
+            </div>
+            <figcaption>Opzione 2</figcaption>
+          </figure>
+          <figure class="case-fig fv-option">
+            <div class="fv-scroll" tabindex="0" aria-label="Opzione 3, pagina intera: scorri per vederla tutta">
+              <img
+                class="case-img"
+                src="assets/img/fv-opzione-3.webp"
+                alt="Opzione 3, quella scelta: la pagina intera del sito online"
+                loading="lazy"
+              >
+            </div>
+            <figcaption>Opzione 3, scelta</figcaption>
+          </figure>
+        </div>
+        <div class="case-grid case-grid-2 mt-5">
+          <figure class="case-fig fv-option">
+            <img
+              class="case-img"
+              src="assets/img/fv-figma-a.webp"
+              alt="Header A in Figma: il titolo su due righe della stessa dimensione"
+              loading="lazy"
+            >
+            <figcaption>Header A</figcaption>
+          </figure>
+          <figure class="case-fig fv-option">
+            <img
+              class="case-img"
+              src="assets/img/fv-figma-b.webp"
+              alt="Header B in Figma: il titolo con dimensioni crescenti e i tre segni arancioni del poster"
+              loading="lazy"
+            >
+            <figcaption>Header B, scelto</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="case-block">
+        <h4 data-reveal>Il programma</h4>
+        <div class="case-text">
+                 <p>
+            Il cuore del sito è il programma. Con i filtri <strong>“When are you free?” </strong>- pensato per una città in perenne movimento come Bruxelles - si sceglie un giorno e restano solo gli eventi di quella data.<br>
+          </p>
+          <p>
+            Ogni evento ha la sua scheda con le informazioni pratiche e il bottone per iscriversi con un Google Form. Quando un laboratorio è pieno, ci si può mettere in lista d'attesa via email.
+          </p>
+          
+        </div>
+        <figure class="case-fig">
+         
+        </figure>
+        <figure class="case-fig">
+          <img
+            class="case-img"
+            src="assets/img/fv-filtri.webp"
+            alt="I filtri del programma: When are you free?, con i giorni del festival"
+            loading="lazy"
+          >
+        </figure>
+      </section>
+
+      <section class="case-block">
+        <h4 data-reveal>Responsive</h4>
+        <div class="case-text">
+         <p>
+            Da telefono le schede vanno in colonna e le biografie delle insegnanti si aprono con “Read more”, per non allungare troppo la pagina.<br>
+            Un bottone in alto attiva <strong>la versione accessibile</strong>, che ferma le animazioni e cambia i colori del sito seguendo le norme <strong>WCAG</strong> che utilizzo sempre, per qualsiasi progetto. 
+          </p>
+          <p>
+            Essendo un festival finanziato dal comune, il sito doveva essere alla portata di tutti.             
+            Il sito è infatti in inglese, francese e olandese, <strong>le lingue di chi vive a Bruxelles</strong>.
+          </p>
+
+           
+        </div>
+        <div class="case-grid fv-phones">
+          <figure class="case-fig">
+            <img
+              class="case-img"
+              src="assets/img/fv-mobile-hero.webp"
+              alt="La homepage da telefono"
+              loading="lazy"
+            >
+          </figure>
+          <figure class="case-fig">
+            <img
+              class="case-img"
+              src="assets/img/fv-mobile-filters.webp"
+              alt="I filtri del programma da telefono"
+              loading="lazy"
+            >
+          </figure>
+          <figure class="case-fig">
+            <img
+              class="case-img"
+              src="assets/img/fv-mobile-friday.webp"
+              alt="La scheda di venerdì da telefono"
+              loading="lazy"
+            >
+          </figure>
+          <figure class="case-fig">
+            <img
+              class="case-img"
+              src="assets/img/fv-mobile-teachers.webp"
+              alt="Una scheda insegnante da telefono con il link Read more"
+              loading="lazy"
+            >
+          </figure>
+        </div>
+      </section>
+      <section class="case-block">
+        <h4 data-reveal>Motion e cursore</h4>
+        <div class="case-text">
+          <p>
+            Alla prima visita il sito si apre come <strong>un sipario</strong>: lo schermo nero si divide in due metà, che scorrono una verso l'alto e una verso il basso. Dalla seconda visita la pagina compare subito.<br>
+            Subito dopo la foto della piazza si avvicina piano, il titolo sale dal basso e i tre segni arancioni del poster si disegnano uno dopo l'altro. 
+          </p>
+          <p>
+            Sul computer il cursore diventa <strong>il mirino di una cinepresa</strong>: quattro angoli che seguono il mouse e, quando si passa su un link o un bottone, si allargano per inquadrarlo, come se lo mettessero a fuoco.<br>
+            Da telefono e con le animazioni ridotte il mirino non compare e resta il cursore normale.
+          </p>
+        </div>
+        <div class="case-grid case-grid-2">
+          <figure class="case-fig fv-option">
+            <video
+              class="case-img fv-video"
+              src="assets/img/fv-sipario.mp4"
+              width="1280"
+              height="800"
+              muted
+              loop
+              playsinline
+              controls
+              preload="metadata"
+              aria-label="L'apertura del sito: il sipario nero si apre e compare il titolo con i tre segni arancioni"
+            ></video>
+            <figcaption>Il sipario di apertura</figcaption>
+          </figure>
+          <figure class="case-fig fv-option">
+            <video
+              class="case-img fv-video"
+              src="assets/img/fv-mirino.mp4"
+              width="1280"
+              height="800"
+              muted
+              loop
+              playsinline
+              controls
+              preload="metadata"
+              aria-label="Il cursore a mirino che segue il mouse e inquadra link e filtri"
+            ></video>
+            <figcaption>Il cursore a mirino</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section class="case-block">
+        <h4 data-reveal>Newsletter e partner</h4>
+        <div class="case-text">
+          <p>
+            In fondo alla pagina c'è l'invito a iscriversi alla newsletter e ci sono i loghi dei partner, ognuno con il link al proprio sito, che si muovono in un'animazione
+            che vuole ricordare <strong> i titoli di coda</strong>, essendo il festival un progetto culturale sul cinema e il teatro. 
+          </p>
+          <a
+            href="https://festivaldelavieurbaine.com"
+            class="fv-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visita il sito <i class="bi bi-arrow-up-right"></i>
+          </a>
+          
+          <br>
+          <a
+            href="https://github.com/martabrentan/festival-vie-urbaine"
+            class="fv-link"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Vedi il codice su GitHub <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </div>
+        <figure class="case-fig">
+          <video
+            class="case-img fv-video"
+            src="assets/img/fv-footer.mp4"
+            width="1280"
+            height="860"
+            muted
+            loop
+            playsinline
+            controls
+            preload="metadata"
+            aria-label="Il footer del sito: l'invito alla mailing list e i loghi dei partner che scorrono come i titoli di coda"
+          ></video>
+        </figure>
+      </section>
+
+      <section class="case-more">
+        <h2 class="section-title" data-reveal>Altri progetti</h2>
+        <div class="case-more-list">
+          <a href="biokinesis.html" target="_blank" class="project-card">
+            <img src="assets/img/sfondo-biokinesis.webp" alt="Mockup progetto Biokinesis" loading="lazy">
+            <div class="project-content">
+              <h5>Biokinesis Brand Guidelines</h5>
+              <p>Brand Identity per uno studio di pilates, fisioterapia e nutrizione</p>
+              <p class="text-muted small">professionale</p>
+            </div>
+          </a>
+          <a href="includo.html" target="_blank" class="project-card">
+            <img src="assets/img/sfondo-includo.webp" alt="Mockup progetto Includo" loading="lazy">
+            <div class="project-content">
+              <h5>Includo Brand Guidelines</h5>
+              <p>Brand Identity per un ente di formazione</p>
+              <p class="text-muted small">personale</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+   <!-- CONTACT -->
+<section class="contact-cta py-5">
+
+  <div class="container">
+
+    <h2 class="section-title text-center mb-5" data-reveal>
+      Hai un progetto, un testo o un'idea? Parliamone.
+    </h2>
+
+    <form action="https://formspree.io/f/xaeqrbdw"
+          method="POST"
+          class="contact-form" data-reveal>
+
+      <div class="form-group">
+        <label for="name">Nome</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Messaggio</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+      </div>
+
+      <button type="submit" class="btn btn-primary">
+        Invia
+      </button>
+
+    </form>
+
+  </div>
+
+</section>
+
+  <!-- FOOTER -->
+  <footer class="footer py-5 bg-dark text-white">
+    <div class="container">
+
+      <div class="row g-4 d-none d-lg-flex">
+
+        <div class="col-md-3">
+          <h5>Su di me</h5>
+          <ul class="list-unstyled">
+            <li><a href="chi-sono.html">Chi sono</a></li>
+            <li><a href="assets/docs/Portfolio Marta Brentan.pdf" target="_blank">Portfolio</a></li>
+           <li><a href="assets/docs/CV Marta Brentan.pdf" target="_blank">CV</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h5>Progetti</h5>
+          <ul class="list-unstyled">
+            <li><a href="editorial.html">Editorial</a></li>
+            <li><a href="voice.html">Voice</a></li>
+            <li><a href="design.html">Design</a></li>
+            <li><a href="progettazione.html">Progettazione</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h5>Contatti</h5>
+          <ul class="list-unstyled">
+            <li><a href="mailto:martabrentan@yahoo.com"><i class="bi bi-envelope me-2"></i>Email</a></li>
+            <li><a href="tel:+393470547503"><i class="bi bi-telephone me-2"></i>Telefono</a></li>
+            <li><a href="https://www.instagram.com/martabrentan" target="_blank"><i class="bi bi-instagram me-2"></i>Instagram</a></li>
+            <li><a href="https://www.behance.net/martabrentan" target="_blank"><i class="bi bi-behance me-2"></i>Behance</a></li>
+            <li><a href="https://www.linkedin.com/in/martabrentan" target="_blank"><i class="bi bi-linkedin me-2"></i>LinkedIn</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-3">
+          <h5>Aiuto</h5>
+          <ul class="list-unstyled">
+            <li><a href="policy.html"> Policy</a></li>
+            <li><a href="contatti.html">Scrivimi</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-mobile d-lg-none">
+
+        <div class="footer-accordion">
+          <button class="accordion-btn" data-bs-toggle="collapse" data-bs-target="#f1">Su di me</button>
+          <div id="f1" class="collapse">
+            <ul class="list-unstyled ps-3">
+                <li><a href="chi-sono.html">Chi sono</a></li>
+                <li><a href="assets/docs/Portfolio Marta Brentan.pdf" target="_blank">Portfolio</a></li>
+              <li><a href="assets/docs/CV Marta Brentan.pdf" target="_blank">CV</a></li>
+              <li><a href="blog.html">Blog</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-accordion">
+          <button class="accordion-btn" data-bs-toggle="collapse" data-bs-target="#f2">Progetti</button>
+          <div id="f2" class="collapse">
+            <ul class="list-unstyled ps-3">
+              <li><a href="editorial.html">Editorial</a></li>
+              <li><a href="voice.html">Voice</a></li>
+              <li><a href="design.html">Design</a></li>
+              <li><a href="progettazione.html">Progettazione</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-accordion">
+          <button class="accordion-btn" data-bs-toggle="collapse" data-bs-target="#f3">Contatti</button>
+          <div id="f3" class="collapse">
+            <ul class="list-unstyled ps-3">
+              <li><a href="mailto:martabrentan@yahoo.com">Email</a></li>
+              <li><a href="tel:+393470547503">Telefono</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-accordion">
+          <button class="accordion-btn" data-bs-toggle="collapse" data-bs-target="#f4">Aiuto</button>
+          <div id="f4" class="collapse">
+            <ul class="list-unstyled ps-3">
+              <li><a href="policy.html"> Policy</a></li>
+              <li><a href="contatti.html"> Scrivimi </a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-social-mobile text-center mt-4">
+          <a href="https://www.instagram.com/martabrentan" target="_blank"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.behance.net/martabrentan" target="_blank"><i class="bi bi-behance"></i></a>
+          <a href="https://www.linkedin.com/in/martabrentan" target="_blank"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+      <hr class="my-4" />
+      <p class="text-center small">© 2026 Marta Brentan – Tutti i diritti riservati</p>
+
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/motion.js" defer></script>
+<script>
+  /* i video partono da soli quando si vedono, tranne con le animazioni ridotte */
+  (function () {
+    var videos = document.querySelectorAll(".fv-video");
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
+    if (!("IntersectionObserver" in window)) {
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) {
+          var p = e.target.play();
+          if (p && p.catch) {
+            p.catch(function () {});
+          }
+        } else {
+          e.target.pause();
+        }
+      });
+    }, { threshold: 0.5 });
+    videos.forEach(function (v) {
+      io.observe(v);
+    });
+  })();
+</script>
+
+</body>
+</html>

@@ -174,7 +174,6 @@
     margin: 0;
   }
 
-  /* opzioni a pagina intera: si scorrono dentro il riquadro */
   .fv-scroll {
     max-height: 640px;
     overflow-y: auto;
@@ -201,14 +200,12 @@
     }
   }
 
-  /* le insegnanti restano subito sotto la scheda del sabato, anche su mobile */
   @media (max-width: 768px) {
     .fv-teachers {
       order: -1;
     }
   }
 
-  /* video della motion */
   .fv-video {
     display: block;
     width: 100%;
@@ -216,14 +213,12 @@
     background: #111;
   }
 
-  /* didascalie delle due opzioni */
   .fv-option figcaption {
     margin-top: .6rem;
     font-size: .85rem;
     color: #777;
   }
 
-  /* schermate da telefono: quattro in riga, due su mobile */
   .fv-phones {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     align-items: start;
@@ -794,7 +789,6 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="assets/js/motion.js" defer></script>
 <script>
-  /* i video partono da soli quando si vedono, tranne con le animazioni ridotte */
   (function () {
     var videos = document.querySelectorAll(".fv-video");
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
